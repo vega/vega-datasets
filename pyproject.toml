@@ -159,9 +159,6 @@ typeCheckingMode = "basic"
 venv = ".venv"
 venvPath = "."
 
-[tool.ty]
-baseline = "ty-baseline.json"
-
 [tool.ty.environment]
 python-version = "3.12"
 

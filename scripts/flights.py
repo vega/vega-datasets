@@ -349,7 +349,7 @@ class DateRange:
         """Construct from a sequence/mapping defined time period."""
         match dates:
             case (start, end):
-                return cls(start, end)
+                return cls(start, end)  # ty: ignore[invalid-argument-type]
             case {"start": start, "end": end}:
                 return cls(start, end)
             case _:
@@ -1004,8 +1004,8 @@ def _file_stem_source[T: (str, pl.Expr)](year: T, month: T, /) -> pl.Expr:
 def _without_suffixes[T: (str, Path)](source: T, /) -> T:
     """Ensure all suffixes (not just the last) are removed."""
     if isinstance(source, str):
-        return source.removesuffix("".join(Path(source).suffixes))
-    return Path(str(source).removesuffix("".join(source.suffixes)))
+        return source.removesuffix("".join(Path(source).suffixes))  # ty: ignore[invalid-explicit-return]
+    return Path(str(source).removesuffix("".join(source.suffixes)))  # ty: ignore[invalid-explicit-return]
 
 
 def _get_args(tp: Any, /) -> tuple[Any, ...]:

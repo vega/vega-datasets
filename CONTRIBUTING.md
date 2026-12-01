@@ -205,9 +205,6 @@ uv run ruff format --check
 uv run --group geo-species ty check
 ```
 
-Known type errors are recorded in `ty-baseline.json`. After you fix one, run
-`uv run --group geo-species ty check --update-baseline` to remove it from the baseline.
-
 To automatically fix issues:
 ```bash
 uv run taplo fmt
