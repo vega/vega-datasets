@@ -797,7 +797,7 @@ class HabitatDataProcessor:
             schema = table.schema
             for col in ["item_id", "common_name", "county_id"]:
                 arr = table.column(col).dictionary_encode()
-                table = table.set_column(schema.get_field_index(col), col, arr)
+                table = table.set_column(schema.get_field_index(col), col, arr)  # pyright: ignore[reportArgumentType]
             return table
 
         # Save to specified format

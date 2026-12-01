@@ -704,7 +704,7 @@ def main(
     logger.info(msg)
     pkg = Package(
         resources=list(iter_resources(data_dir, overrides)),
-        **pkg_meta,  # ty: ignore[invalid-argument-type]
+        **pkg_meta,  # type: ignore
     )
     msg = f"Collected {len(pkg.resources)} resources"
     logger.info(msg)
