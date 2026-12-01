@@ -36,6 +36,9 @@ jobs:
           uv run ruff check
           uv run ruff format --check
 
+      - name: Type check (python)
+        run: uv run --group geo-species ty check
+
       - name: Install Node dependencies
         run: npm ci
 

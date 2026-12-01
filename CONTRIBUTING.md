@@ -200,7 +200,13 @@ uv run taplo fmt --check --diff
 # Python linting and formatting
 uv run ruff check
 uv run ruff format --check
+
+# Python type checking (ty); the geo-species group provides imports for scripts/species.py
+uv run --group geo-species ty check
 ```
+
+Known type errors are recorded in `ty-baseline.json`. After you fix one, run
+`uv run --group geo-species ty check --update-baseline` to remove it from the baseline.
 
 To automatically fix issues:
 ```bash
@@ -298,7 +304,7 @@ The workflow in `.github/workflows/site.yml` builds and checks pull requests wit
 
 3. Run checks and build:
    ```
-   uv run taplo fmt --check --diff && uv run ruff check && uv run ruff format --check
+   uv run taplo fmt --check --diff && uv run ruff check && uv run ruff format --check && uv run --group geo-species ty check
    npm run build
    ```
 
