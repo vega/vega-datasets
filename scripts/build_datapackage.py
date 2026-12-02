@@ -194,7 +194,7 @@ def render_markdown_patch(path: str, data: dict[str, Any]) -> str:
     return template.render(**data)
 
 
-fl_markdown.render_markdown = render_markdown_patch
+fl_markdown.render_markdown = render_markdown_patch  # ty: ignore[invalid-assignment]
 
 
 def identify_multi_format_datasets(data_root: Path) -> set[str]:
@@ -508,11 +508,12 @@ def _merge_package_metadata(
     # In both `package.json` & `datapackage_additions.toml`
     overlapping_keys = incoming_keys.intersection(pkg_meta)
 
+    current = cast("Mapping[str, Any]", pkg_meta)
     changes = dict[str, Any](copy.deepcopy(pkg_meta))
 
     # Extract and handle colliding content
     for k in overlapping_keys:
-        item = pkg_meta[k]
+        item = current[k]
         extra = additions.pop(k)
         if type(item) is not type(extra):
             msg = (
@@ -536,7 +537,7 @@ def _merge_package_metadata(
 
     # Remaining are in-spec and only in `datapackage_additions.toml`
     changes |= additions
-    return PackageMeta(**changes)
+    return PackageMeta(**changes)  # ty: ignore[missing-typed-dict-key]
 
 
 def extract_package_metadata(
@@ -659,12 +660,13 @@ def write_string_overrides_ts(pkg: Package, repo_dir: Path) -> None:
     string_fields_by_csv: dict[str, list[str]] = {}
 
     for resource in pkg.resources:
-        if resource.path.endswith(".csv") and resource.schema:
+        path = resource.path
+        if path is not None and path.endswith(".csv") and resource.schema:
             string_fields = [
                 f.name for f in resource.schema.fields if f.type == "string"
             ]
             if string_fields:
-                string_fields_by_csv[resource.path] = string_fields
+                string_fields_by_csv[path] = string_fields
 
     ts_path = repo_dir / "src" / "stringOverrides.ts"
     with ts_path.open("w", encoding="utf-8") as f:
@@ -702,7 +704,7 @@ def main(
     logger.info(msg)
     pkg = Package(
         resources=list(iter_resources(data_dir, overrides)),
-        **pkg_meta,  # type: ignore[arg-type]
+        **pkg_meta,  # type: ignore
     )
     msg = f"Collected {len(pkg.resources)} resources"
     logger.info(msg)

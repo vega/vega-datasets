@@ -200,7 +200,7 @@ def process_state_records(census_data: CensusResponse) -> list[StateIncome]:
             if isinstance(mapping, dict):
                 group = mapping["group"]
                 if "sum_vars" in mapping:
-                    count = sum(int(state_data[var]) for var in mapping["sum_vars"])
+                    count = sum(int(state_data[var]) for var in mapping["sum_vars"])  # ty: ignore[not-iterable]
                 else:
                     count = int(state_data[code_str])
 
