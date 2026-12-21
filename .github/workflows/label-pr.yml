@@ -1,0 +1,43 @@
+name: Label PR
+
+on:
+  workflow_run:
+    workflows: [Lint PR]
+    types: [completed]
+
+permissions:
+  pull-requests: write
+
+jobs:
+  label:
+    name: Label PR from title
+    if: github.event.workflow_run.event == 'pull_request' && github.event.workflow_run.conclusion == 'success'
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/github-script@v9
+        with:
+          script: |
+            // Fork runs can have an empty workflow_run.pull_requests array.
+            const run = context.payload.workflow_run;
+            if (!run.head_repository) return;
+            const {data} = await github.rest.pulls.list({
+              ...context.repo,
+              state: 'open',
+              head: `${run.head_repository.owner.login}:${run.head_branch}`,
+            });
+            const pr = data.find(({head}) =>
+              head.repo?.id === run.head_repository.id && head.ref === run.head_branch && head.sha === run.head_sha
+            );
+            if (!pr) return;
+
+            // Used by .github/release.yml to group the release notes.
+            const labels = {
+              feat: 'enhancement', perf: 'enhancement', fix: 'bug', docs: 'documentation',
+              build: 'maintenance', chore: 'maintenance', ci: 'maintenance',
+              refactor: 'maintenance', style: 'maintenance', test: 'maintenance',
+            };
+            const [, type, breaking] = /^(\w+)(?:\([^)]*\))?(!)?: /.exec(pr.title) ?? [];
+            const label = breaking ? 'breaking' : labels[type];
+            if (label) {
+              await github.rest.issues.addLabels({ ...context.repo, issue_number: pr.number, labels: [label] });
+            }
