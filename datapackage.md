@@ -1,5 +1,5 @@
 # vega-datasets
-`3.3.1` | [GitHub](git+http://github.com/vega/vega-datasets.git) | 2026-12-28 01:02:43 [UTC]
+`3.3.1` | [GitHub](git+http://github.com/vega/vega-datasets.git) | 2026-12-28 01:21:43 [UTC]
 
 Common repository for example datasets used by Vega related projects. 
 BSD-3-Clause license applies only to package code and infrastructure. Users should verify their use of datasets 

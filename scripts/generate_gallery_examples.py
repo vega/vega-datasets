@@ -663,7 +663,7 @@ def _build_altair_example(
     categories = _altair_string_list(record, "categories", name, allow_empty=False)
     datasets = _altair_string_list(record, "datasets", name)
 
-    canonical_prefix = "tests/examples_arguments_syntax/"
+    canonical_prefix = "examples/arguments_syntax/"
     if not path.startswith(canonical_prefix) or not path.endswith(".py"):
         msg = (
             f"Altair example {name!r} has non-canonical source path {path!r}; "
