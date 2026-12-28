@@ -503,11 +503,11 @@ def build_dataset(
     resource: dict[str, Any], used_by: list[str], url: str, thumbs: Path
 ) -> dict[str, Any]:
     fmt = resource["format"].lstrip(".")
-    path = REPO_ROOT / "data" / resource["path"]
+    path = REPO_ROOT / resource["path"]
     entry: dict[str, Any] = {
         "name": resource["name"],
         **_present(resource, ("title",)),
-        "file": resource["path"],
+        "file": path.name,
         "url": url,
         "format": fmt,
         "kind": resource["type"],
@@ -575,7 +575,7 @@ REPO_BLOB: Final = "https://github.com/vega/vega-datasets/blob/main/"
 _RELATIVE_LINK: Final = re.compile(r"\]\((?!https?:|mailto:|#)([^)\s]+)\)")
 
 
-def readme_markdown(text: str, resource_paths: dict[str, str]) -> str:
+def readme_markdown(text: str, resource_files: dict[str, str]) -> str:
     """
     Adapt README.md for the home page.
 
@@ -586,11 +586,11 @@ def readme_markdown(text: str, resource_paths: dict[str, str]) -> str:
     sections are shown) and links to the site itself at the home page, and sends
     other relative links to GitHub.
 
-    ``resource_paths`` maps each resource's file path to its name.
+    ``resource_files`` maps each resource's file name to its resource name.
     """
-    # datapackage.md anchors are GitHub's heading slugs of the file paths.
+    # datapackage.md anchors are GitHub's heading slugs of the file names.
     anchors = {
-        re.sub(r"[^a-z0-9_-]", "", p.lower()): n for p, n in resource_paths.items()
+        re.sub(r"[^a-z0-9_-]", "", p.lower()): n for p, n in resource_files.items()
     }
     lines = [
         line
@@ -648,13 +648,16 @@ def build(
             used_by[name].append(example["id"])
     datasets = [
         build_dataset(
-            r, used_by[r["name"]], data_url(r["path"], major, released), thumbs
+            r,
+            used_by[r["name"]],
+            data_url(Path(r["path"]).name, major, released),
+            thumbs,
         )
         for r in pkg["resources"]
     ]
     readme = readme_markdown(
         (REPO_ROOT / "README.md").read_text("utf-8"),
-        {r["path"]: r["name"] for r in pkg["resources"]},
+        {Path(r["path"]).name: r["name"] for r in pkg["resources"]},
     )
     catalog = {
         "package": {"name": pkg["name"], "version": version, "commit": git_commit()},

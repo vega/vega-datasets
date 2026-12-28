@@ -433,14 +433,13 @@ def test_build_vegalite_examples_skips_non_dict_items():
 def test_build_name_map():
     datapackage = {
         "resources": [
-            {"name": "cars", "path": "cars.json"},
-            {"name": "us_state_capitals", "path": "us-state-capitals.json"},
+            {"name": "cars", "path": "data/cars.json"},
+            {"name": "us_state_capitals", "path": "data/us-state-capitals.json"},
         ]
     }
     name_map = build_name_map(datapackage)
 
-    # Each resource produces 2-3 entries: path, data/filename, filename
-    # (bare filenames like "cars.json" collide with the path, producing 2)
+    # Specs refer to a file with or without the data/ prefix, so both are mapped.
     assert name_map == {
         "cars.json": "cars",
         "data/cars.json": "cars",

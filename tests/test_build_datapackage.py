@@ -2,12 +2,19 @@
 
 from __future__ import annotations
 
+import json
 import subprocess as sp
 from typing import TYPE_CHECKING, Any, cast
 
 import pytest
 
-from scripts.build_datapackage import ResourceAdapter, git_blob_sha1, iter_resources
+from scripts.build_datapackage import (
+    Package,
+    ResourceAdapter,
+    git_blob_sha1,
+    iter_resources,
+    write_string_overrides_ts,
+)
 
 if TYPE_CHECKING:
     from pathlib import Path
@@ -51,6 +58,32 @@ def test_iter_resources_hashes_working_tree(
     (resource,) = iter_resources(tmp_path, {})
     assert resource.bytes == fp.stat().st_size
     assert resource.hash == git_blob_sha1(fp)
+
+
+def test_string_overrides_are_keyed_by_file_name(
+    tmp_path: Path, monkeypatch: pytest.MonkeyPatch
+) -> None:
+    """
+    Descriptor paths start with ``data/``; string override keys must not.
+
+    ``src/data.ts`` looks overrides up by bare file name, and a key it can't find
+    raises no error: airport codes such as ``0E0`` would load as the number 0.
+    """
+    data = tmp_path / "data"
+    data.mkdir()
+    (tmp_path / "src").mkdir()
+    (data / "airports.csv").write_text("iata,elevation\n0E0,1\nABC,2\n", "utf-8")
+    monkeypatch.chdir(data)
+    overrides: Any = {
+        "airports.csv": {"schema": {"fields": [{"name": "iata", "type": "string"}]}}
+    }
+    pkg = Package(name="fixture", resources=list(iter_resources(data, overrides)))
+    assert [resource.path for resource in pkg.resources] == ["data/airports.csv"]
+
+    write_string_overrides_ts(pkg, tmp_path)
+    text = (tmp_path / "src" / "stringOverrides.ts").read_text("utf-8")
+    literal = text.removeprefix("export default ").partition(" as ")[0]
+    assert json.loads(literal) == {"airports.csv": ["iata"]}
 
 
 def test_with_extras_keeps_standard_table_schema_properties(

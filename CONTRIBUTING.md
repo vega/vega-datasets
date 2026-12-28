@@ -82,7 +82,7 @@ The metadata system combines automatic inference with manual specification:
 2. You provide additional context and documentation in `_data/datapackage_additions.toml`
 3. The build process merges these together, with manual entries taking precedence over inferred ones
 
-For each dataset, add an entry to `_data/datapackage_additions.toml`:
+For each dataset, add an entry to `_data/datapackage_additions.toml`. Its `path` is the file name within `data/`; the build writes it to `datapackage.json` as `data/<file name>`:
 
 ```toml
 [[resources]] # Path: example.json

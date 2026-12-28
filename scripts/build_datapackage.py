@@ -109,6 +109,7 @@ type OutputFormat = Literal["json", "yaml", "md"]
 ADDITIONS_TOML: LiteralString = "datapackage_additions.toml"
 NPM_PACKAGE: Literal["package.json"] = "package.json"
 DATAPACKAGE: Literal["datapackage"] = "datapackage"
+DATA_DIR: Literal["data"] = "data"
 
 POLARS_PY_TO_FL_FIELD: Mapping[PythonDataType, type[fl.Field]] = {
     int: IntegerField,
@@ -607,6 +608,10 @@ def iter_resources(
             )
             resource = ResourceAdapter.with_extras(resource, **metadata)
         resource.hash = git_blob_sha1(fp)
+        # Inference reads files relative to `root`, but a descriptor's paths are
+        # relative to the descriptor, which is written to the parent of `/data/`.
+        # https://datapackage.org/standard/data-resource/#path-or-data
+        resource.path = f"{DATA_DIR}/{name}"
         yield resource
 
 
@@ -656,7 +661,12 @@ def write_package(pkg: Package, repo_dir: Path, *formats: OutputFormat) -> None:
 
 
 def write_string_overrides_ts(pkg: Package, repo_dir: Path) -> None:
-    """Generate src/stringOverrides.ts listing fields that should remain strings."""
+    """
+    Generate src/stringOverrides.ts listing fields that should remain strings.
+
+    Keys are bare file names, not descriptor paths: ``src/data.ts`` looks them up
+    by the names in ``src/urls.ts``, and a miss silently converts text to numbers.
+    """
     string_fields_by_csv: dict[str, list[str]] = {}
 
     for resource in pkg.resources:
@@ -666,7 +676,7 @@ def write_string_overrides_ts(pkg: Package, repo_dir: Path) -> None:
                 f.name for f in resource.schema.fields if f.type == "string"
             ]
             if string_fields:
-                string_fields_by_csv[path] = string_fields
+                string_fields_by_csv[Path(path).name] = string_fields
 
     ts_path = repo_dir / "src" / "stringOverrides.ts"
     with ts_path.open("w", encoding="utf-8") as f:
@@ -685,7 +695,7 @@ def main(
         msg = f"Expected one of {['json', 'yaml']!r} but got {output_format!r}"
         raise TypeError(msg)
     repo_dir: Path = Path(__file__).parent.parent
-    data_dir: Path = repo_dir / "data"
+    data_dir: Path = repo_dir / DATA_DIR
     sources_toml: Path = repo_dir / "_data" / ADDITIONS_TOML
     npm_json = repo_dir / NPM_PACKAGE
 

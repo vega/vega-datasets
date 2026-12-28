@@ -20,7 +20,7 @@
     }
   ],
   "version": "3.3.1",
-  "created": "2026-12-28T01:02:43.126580+00:00",
+  "created": "2026-12-28T02:45:22.455303+00:00",
   "resources": [
     {
       "name": "icon_7zip",
@@ -40,7 +40,7 @@
           "path": "https://www.7-zip.org/"
         }
       ],
-      "path": "7zip.png",
+      "path": "data/7zip.png",
       "scheme": "file",
       "format": "png",
       "mediatype": "image/png",
@@ -65,7 +65,7 @@
           "path": "https://www.faa.gov/air_traffic/flight_info/aeronav/aero_data/NASR_Subscription/"
         }
       ],
-      "path": "airports.csv",
+      "path": "data/airports.csv",
       "scheme": "file",
       "format": "csv",
       "mediatype": "text/csv",
@@ -123,7 +123,7 @@
           "path": "https://www.cpc.ncep.noaa.gov/products/people/wwang/cfsv2_fcst_history/"
         }
       ],
-      "path": "annual-precip.json",
+      "path": "data/annual-precip.json",
       "scheme": "file",
       "format": "json",
       "mediatype": "text/json",
@@ -146,7 +146,7 @@
           "path": "https://www.jstor.org/stable/2682899"
         }
       ],
-      "path": "anscombe.json",
+      "path": "data/anscombe.json",
       "scheme": "file",
       "format": "json",
       "mediatype": "text/json",
@@ -196,7 +196,7 @@
           "path": "https://books.google.com/books?id=OUfxLocnpKkC&pg=PA19"
         }
       ],
-      "path": "barley.json",
+      "path": "data/barley.json",
       "scheme": "file",
       "format": "json",
       "mediatype": "text/json",
@@ -259,7 +259,7 @@
           "path": "https://www.birds.cornell.edu/home/ebird-data-access-terms-of-use/"
         }
       ],
-      "path": "bird-migration.csv",
+      "path": "data/bird-migration.csv",
       "scheme": "file",
       "format": "csv",
       "mediatype": "text/csv",
@@ -326,7 +326,7 @@
           "path": "http://wildlife.faa.gov"
         }
       ],
-      "path": "birdstrikes.csv",
+      "path": "data/birdstrikes.csv",
       "scheme": "file",
       "format": "csv",
       "mediatype": "text/csv",
@@ -412,7 +412,7 @@
           "path": "https://www.govinfo.gov/app/details/BUDGET-2016-DB/BUDGET-2016-DB-3"
         }
       ],
-      "path": "budget.json",
+      "path": "data/budget.json",
       "scheme": "file",
       "format": "json",
       "mediatype": "text/json",
@@ -735,7 +735,7 @@
           "path": "https://www.whitehouse.gov/omb/"
         }
       ],
-      "path": "budgets.json",
+      "path": "data/budgets.json",
       "scheme": "file",
       "format": "json",
       "mediatype": "text/json",
@@ -789,7 +789,7 @@
           "path": "https://mbostock.github.io/protovis/ex/antibiotics-burtin.html"
         }
       ],
-      "path": "burtin.json",
+      "path": "data/burtin.json",
       "scheme": "file",
       "format": "json",
       "mediatype": "text/json",
@@ -848,7 +848,7 @@
           "path": "http://lib.stat.cmu.edu/datasets/"
         }
       ],
-      "path": "cars.json",
+      "path": "data/cars.json",
       "scheme": "file",
       "format": "json",
       "mediatype": "text/json",
@@ -923,7 +923,7 @@
           "path": "https://scrippsco2.ucsd.edu/assets/data/atmospheric/stations/in_situ_co2/monthly/monthly_in_situ_co2_mlo.csv"
         }
       ],
-      "path": "co2-concentration.csv",
+      "path": "data/co2-concentration.csv",
       "scheme": "file",
       "format": "csv",
       "mediatype": "text/csv",
@@ -971,7 +971,7 @@
           "version": "14"
         }
       ],
-      "path": "countries.json",
+      "path": "data/countries.json",
       "scheme": "file",
       "format": "json",
       "mediatype": "text/json",
@@ -1040,7 +1040,7 @@
           "path": "https://nrs.lib.harvard.edu/urn-3:hms.count:1177146?n=21"
         }
       ],
-      "path": "crimea.json",
+      "path": "data/crimea.json",
       "scheme": "file",
       "format": "json",
       "mediatype": "text/json",
@@ -1109,7 +1109,7 @@
           "path": "https://ourworldindata.org/natural-catastrophes"
         }
       ],
-      "path": "disasters.csv",
+      "path": "data/disasters.csv",
       "scheme": "file",
       "format": "csv",
       "mediatype": "text/csv",
@@ -1144,7 +1144,7 @@
           "path": "https://archive.nytimes.com/www.nytimes.com/imagepages/2010/05/02/business/02metrics.html"
         }
       ],
-      "path": "driving.json",
+      "path": "data/driving.json",
       "scheme": "file",
       "format": "json",
       "mediatype": "text/json",
@@ -1205,7 +1205,7 @@
           "path": "https://earthquake.usgs.gov/earthquakes/feed/v1.0/summary/all_week.geojson"
         }
       ],
-      "path": "earthquakes.json",
+      "path": "data/earthquakes.json",
       "scheme": "file",
       "format": "geojson",
       "mediatype": "text/geojson",
@@ -1231,7 +1231,7 @@
           "path": "https://www.mozilla.org/firefox/"
         }
       ],
-      "path": "ffox.png",
+      "path": "data/ffox.png",
       "scheme": "file",
       "format": "png",
       "mediatype": "image/png",
@@ -1244,7 +1244,7 @@
       "type": "table",
       "title": "Flare class dependency network",
       "description": "Network of class dependencies for the Flare visualization library. Each entry\nrepresents a directed edge where the `source` class depends on (imports) the `target` class.\nIDs correspond to those in `flare.json`.",
-      "path": "flare-dependencies.json",
+      "path": "data/flare-dependencies.json",
       "scheme": "file",
       "format": "json",
       "mediatype": "text/json",
@@ -1282,7 +1282,7 @@
       "type": "table",
       "title": "Flare package and class hierarchy",
       "description": "Class hierarchy of the Flare visualization library. Used with `flare-dependencies.json`\nto represent the complete package/class structure.\n\nRepresents a tree structure where nodes have different fields depending on their role:\n- Root node: only `id` and `name`\n- Branch nodes: `id`, `name`, and `parent`\n- Leaf nodes: `id`, `name`, `parent`, and `size`\n",
-      "path": "flare.json",
+      "path": "data/flare.json",
       "scheme": "file",
       "format": "json",
       "mediatype": "text/json",
@@ -1333,7 +1333,7 @@
           "path": "https://www.transtats.bts.gov/DL_SelectFields.asp?gnoyr_VQ=FGJ&QO_fu146_anzr=b0-gvzr"
         }
       ],
-      "path": "flights-10k.json",
+      "path": "data/flights-10k.json",
       "scheme": "file",
       "format": "json",
       "mediatype": "text/json",
@@ -1389,7 +1389,7 @@
           "path": "https://www.transtats.bts.gov/DL_SelectFields.asp?gnoyr_VQ=FGJ&QO_fu146_anzr=b0-gvzr"
         }
       ],
-      "path": "flights-200k.arrow",
+      "path": "data/flights-200k.arrow",
       "scheme": "file",
       "format": ".arrow",
       "mediatype": "application/vnd.apache.arrow.file",
@@ -1430,7 +1430,7 @@
           "path": "https://www.transtats.bts.gov/DL_SelectFields.asp?gnoyr_VQ=FGJ&QO_fu146_anzr=b0-gvzr"
         }
       ],
-      "path": "flights-200k.json",
+      "path": "data/flights-200k.json",
       "scheme": "file",
       "format": "json",
       "mediatype": "text/json",
@@ -1477,7 +1477,7 @@
           "path": "https://www.transtats.bts.gov/DL_SelectFields.asp?gnoyr_VQ=FGJ&QO_fu146_anzr=b0-gvzr"
         }
       ],
-      "path": "flights-20k.json",
+      "path": "data/flights-20k.json",
       "scheme": "file",
       "format": "json",
       "mediatype": "text/json",
@@ -1533,7 +1533,7 @@
           "path": "https://www.transtats.bts.gov/DL_SelectFields.asp?gnoyr_VQ=FGJ&QO_fu146_anzr=b0-gvzr"
         }
       ],
-      "path": "flights-2k.json",
+      "path": "data/flights-2k.json",
       "scheme": "file",
       "format": "json",
       "mediatype": "text/json",
@@ -1589,7 +1589,7 @@
           "path": "https://www.transtats.bts.gov/DL_SelectFields.asp?gnoyr_VQ=FGJ&QO_fu146_anzr=b0-gvzr"
         }
       ],
-      "path": "flights-3m.parquet",
+      "path": "data/flights-3m.parquet",
       "scheme": "file",
       "format": "parquet",
       "mediatype": "application/parquet",
@@ -1639,7 +1639,7 @@
           "path": "https://www.transtats.bts.gov/DL_SelectFields.asp?gnoyr_VQ=FGJ&QO_fu146_anzr=b0-gvzr"
         }
       ],
-      "path": "flights-5k.json",
+      "path": "data/flights-5k.json",
       "scheme": "file",
       "format": "json",
       "mediatype": "text/json",
@@ -1695,7 +1695,7 @@
           "path": "https://www.transtats.bts.gov/DL_SelectFields.asp?gnoyr_VQ=FGJ&QO_fu146_anzr=b0-gvzr"
         }
       ],
-      "path": "flights-airport.csv",
+      "path": "data/flights-airport.csv",
       "scheme": "file",
       "format": "csv",
       "mediatype": "text/csv",
@@ -1736,7 +1736,7 @@
           "path": "https://github.com/openfootball/football.json"
         }
       ],
-      "path": "football.json",
+      "path": "data/football.json",
       "scheme": "file",
       "format": "json",
       "mediatype": "text/json",
@@ -1803,7 +1803,7 @@
           "path": "https://altair-viz.github.io/gallery/"
         }
       ],
-      "path": "gallery-examples.json",
+      "path": "data/gallery-examples.json",
       "scheme": "file",
       "format": "json",
       "mediatype": "text/json",
@@ -1900,7 +1900,7 @@
           "path": "https://docs.google.com/spreadsheets/d/1i5AEui3WZNZqh7MQ4AKkJuCz4rRxGR_pw_9gtbcBOqQ/edit?gid=501532268#gid=501532268"
         }
       ],
-      "path": "gapminder-health-income.csv",
+      "path": "data/gapminder-health-income.csv",
       "scheme": "file",
       "format": "csv",
       "mediatype": "text/csv",
@@ -1986,7 +1986,7 @@
           "path": "https://www.gapminder.org/data/documentation/"
         }
       ],
-      "path": "gapminder.json",
+      "path": "data/gapminder.json",
       "scheme": "file",
       "format": "json",
       "mediatype": "text/json",
@@ -2076,7 +2076,7 @@
           "path": "https://www.gimp.org/about/"
         }
       ],
-      "path": "gimp.png",
+      "path": "data/gimp.png",
       "scheme": "file",
       "format": "png",
       "mediatype": "image/png",
@@ -2101,7 +2101,7 @@
           "path": "https://github.com/vega/vega-datasets/blob/main/scripts/github.py"
         }
       ],
-      "path": "github.csv",
+      "path": "data/github.csv",
       "scheme": "file",
       "format": "csv",
       "mediatype": "text/csv",
@@ -2141,7 +2141,7 @@
           "path": "https://data.giss.nasa.gov/gistemp/"
         }
       ],
-      "path": "global-temp.csv",
+      "path": "data/global-temp.csv",
       "scheme": "file",
       "format": "csv",
       "mediatype": "text/csv",
@@ -2183,7 +2183,7 @@
           "path": "https://www.census.gov/data/developers/guidance/api-user-guide.html"
         }
       ],
-      "path": "income.json",
+      "path": "data/income.json",
       "scheme": "file",
       "format": "json",
       "mediatype": "text/json",
@@ -2242,7 +2242,7 @@
           "path": "https://www.eia.gov/beta/electricity/data/browser/#/topic/0?agg=2,0,1&fuel=vvg&geo=00000g&sec=g&linechart=ELEC.GEN.OTH-IA-99.A~ELEC.GEN.COW-IA-99.A~ELEC.GEN.PEL-IA-99.A~ELEC.GEN.PC-IA-99.A~ELEC.GEN.NG-IA-99.A~~ELEC.GEN.NUC-IA-99.A~ELEC.GEN.HYC-IA-99.A~ELEC.GEN.AOR-IA-99.A~ELEC.GEN.HPS-IA-99.A~&columnchart=ELEC.GEN.ALL-IA-99.A&map=ELEC.GEN.ALL-IA-99.A&freq=A&start=2001&end=2017&ctype=linechart&ltype=pin&tab=overview&maptype=0&rse=0&pin="
         }
       ],
-      "path": "iowa-electricity.csv",
+      "path": "data/iowa-electricity.csv",
       "scheme": "file",
       "format": "csv",
       "mediatype": "text/csv",
@@ -2285,7 +2285,7 @@
           "version": "6.0"
         }
       ],
-      "path": "jobs.json",
+      "path": "data/jobs.json",
       "scheme": "file",
       "format": "json",
       "mediatype": "text/json",
@@ -2338,7 +2338,7 @@
           "path": "http://spreadsheets.latimes.com/la-riots-deaths/"
         }
       ],
-      "path": "la-riots.csv",
+      "path": "data/la-riots.csv",
       "scheme": "file",
       "format": "csv",
       "mediatype": "text/csv",
@@ -2412,7 +2412,7 @@
           "path": "https://data.london.gov.uk/dataset/statistical-gis-boundary-files-for-london-20od9/"
         }
       ],
-      "path": "londonBoroughs.json",
+      "path": "data/londonBoroughs.json",
       "scheme": "file",
       "format": "topojson",
       "mediatype": "text/topojson",
@@ -2438,7 +2438,7 @@
           "path": "https://github.com/vega/vega-datasets/blob/main/data/londonBoroughs.json"
         }
       ],
-      "path": "londonCentroids.json",
+      "path": "data/londonCentroids.json",
       "scheme": "file",
       "format": "json",
       "mediatype": "text/json",
@@ -2485,7 +2485,7 @@
           "path": "https://github.com/oobrien/vis/blob/master/tubecreature/data/tfl_lines.json"
         }
       ],
-      "path": "londonTubeLines.json",
+      "path": "data/londonTubeLines.json",
       "scheme": "file",
       "format": "topojson",
       "mediatype": "text/topojson",
@@ -2509,7 +2509,7 @@
           "title": "Generated Data"
         }
       ],
-      "path": "lookup_groups.csv",
+      "path": "data/lookup_groups.csv",
       "scheme": "file",
       "format": "csv",
       "mediatype": "text/csv",
@@ -2545,7 +2545,7 @@
           "title": "Generated Data"
         }
       ],
-      "path": "lookup_people.csv",
+      "path": "data/lookup_people.csv",
       "scheme": "file",
       "format": "csv",
       "mediatype": "text/csv",
@@ -2586,7 +2586,7 @@
           "path": "https://www-cs-faculty.stanford.edu/~knuth/sgb.html"
         }
       ],
-      "path": "miserables.json",
+      "path": "data/miserables.json",
       "scheme": "file",
       "format": "json",
       "mediatype": "text/json",
@@ -2616,7 +2616,7 @@
           "path": "https://www.royal.uk/interregnum-1649-1660"
         }
       ],
-      "path": "monarchs.json",
+      "path": "data/monarchs.json",
       "scheme": "file",
       "format": "json",
       "mediatype": "text/json",
@@ -2658,7 +2658,7 @@
       "type": "table",
       "title": "Movie box office, budgets and ratings",
       "description": "A collection of films and their performance metrics, including box office earnings, budgets,\nand audience ratings. Contains known data quality issues typical of real-world datasets:\n- Some movie titles with numeric names (1776, 2012, 300, etc.) are stored as JSON numbers rather than strings\n- Release dates use 'MMM DD YYYY' format rather than ISO 8601\n\nThese characteristics make it suitable as a teaching resource for developing data cleaning\nand validation skills in real-world analysis workflows.",
-      "path": "movies.json",
+      "path": "data/movies.json",
       "scheme": "file",
       "format": "json",
       "mediatype": "text/json",
@@ -2756,7 +2756,7 @@
           "title": "Generated Data"
         }
       ],
-      "path": "normal-2d.json",
+      "path": "data/normal-2d.json",
       "scheme": "file",
       "format": "json",
       "mediatype": "text/json",
@@ -2801,7 +2801,7 @@
           "path": "https://mbostock.github.io/protovis/ex/us_stats.js"
         }
       ],
-      "path": "obesity.json",
+      "path": "data/obesity.json",
       "scheme": "file",
       "format": "json",
       "mediatype": "text/json",
@@ -2845,7 +2845,7 @@
           "path": "https://www.cboe.com/tradable_products/vix/vix_historical_data/"
         }
       ],
-      "path": "ohlc.json",
+      "path": "data/ohlc.json",
       "scheme": "file",
       "format": "json",
       "mediatype": "text/json",
@@ -2912,7 +2912,7 @@
           "path": "https://github.com/allisonhorst/penguins"
         }
       ],
-      "path": "penguins.json",
+      "path": "data/penguins.json",
       "scheme": "file",
       "format": "json",
       "mediatype": "text/json",
@@ -2975,7 +2975,7 @@
           "path": "http://www.celestegame.com/"
         }
       ],
-      "path": "platformer-terrain.json",
+      "path": "data/platformer-terrain.json",
       "scheme": "file",
       "format": "json",
       "mediatype": "text/json",
@@ -3046,7 +3046,7 @@
           "path": "https://api.open.fec.gov/developers/"
         }
       ],
-      "path": "political-contributions.json",
+      "path": "data/political-contributions.json",
       "scheme": "file",
       "format": "json",
       "mediatype": "text/json",
@@ -3182,7 +3182,7 @@
           "path": "https://usa.ipums.org/usa/"
         }
       ],
-      "path": "population.json",
+      "path": "data/population.json",
       "scheme": "file",
       "format": "json",
       "mediatype": "text/json",
@@ -3245,7 +3245,7 @@
           "path": "https://www.aoml.noaa.gov/hrd-faq/#landfalls-by-state"
         }
       ],
-      "path": "population_engineers_hurricanes.csv",
+      "path": "data/population_engineers_hurricanes.csv",
       "scheme": "file",
       "format": "csv",
       "mediatype": "text/csv",
@@ -3295,7 +3295,7 @@
           "path": "https://www.ncdc.noaa.gov/cdo-web/datatools/normals"
         }
       ],
-      "path": "seattle-weather-hourly-normals.csv",
+      "path": "data/seattle-weather-hourly-normals.csv",
       "scheme": "file",
       "format": "csv",
       "mediatype": "text/csv",
@@ -3341,7 +3341,7 @@
           "path": "https://www.ncdc.noaa.gov/cdo-web/datatools/records"
         }
       ],
-      "path": "seattle-weather.csv",
+      "path": "data/seattle-weather.csv",
       "scheme": "file",
       "format": "csv",
       "mediatype": "text/csv",
@@ -3401,7 +3401,7 @@
           "path": "https://finance.yahoo.com/quote/%5EDJI/history/"
         }
       ],
-      "path": "sp500-2000.csv",
+      "path": "data/sp500-2000.csv",
       "scheme": "file",
       "format": "csv",
       "mediatype": "text/csv",
@@ -3446,7 +3446,7 @@
       "type": "table",
       "title": "S&P 500 monthly closing values",
       "description": "Monthly closing values of the S&P 500 stock market index \nfrom January 2000 to March 2010. Captures several significant market events including \nthe dot-com bubble burst (2000-2002), the mid-2000s bull market, and the 2008 financial crisis. \n",
-      "path": "sp500.csv",
+      "path": "data/sp500.csv",
       "scheme": "file",
       "format": "csv",
       "mediatype": "text/csv",
@@ -3491,7 +3491,7 @@
           "path": "https://www.census.gov/geographies/mapping-files/time-series/geo/cartographic-boundary.html"
         }
       ],
-      "path": "species.csv",
+      "path": "data/species.csv",
       "scheme": "file",
       "format": "csv",
       "mediatype": "text/csv",
@@ -3538,7 +3538,7 @@
       "type": "table",
       "title": "Monthly stock prices for five companies",
       "description": "Monthly stock prices for five companies from 2000 to 2010.",
-      "path": "stocks.csv",
+      "path": "data/stocks.csv",
       "scheme": "file",
       "format": "csv",
       "mediatype": "text/csv",
@@ -3568,7 +3568,7 @@
       "type": "table",
       "title": "Restaurant and cafe latitudes in Seattle's University District",
       "description": "Point locations of restaurants and cafes in Seattle's University \nDistrict, categorized by cuisine type. Used to create a [ridgeline plot example](https://vega.github.io/vega/examples/u-district-cuisine/) \nshowing the prevalence of various food and beverage categories. The example graphic \nusing this dataset states that it originally appeared in Alaska Airlines Beyond Magazine (Sep 2017, p. 120)",
-      "path": "udistrict.json",
+      "path": "data/udistrict.json",
       "scheme": "file",
       "format": "json",
       "mediatype": "text/json",
@@ -3619,7 +3619,7 @@
           "path": "https://www.bls.gov/web/empsit/cpseea31.htm"
         }
       ],
-      "path": "unemployment-across-industries.json",
+      "path": "data/unemployment-across-industries.json",
       "scheme": "file",
       "format": "json",
       "mediatype": "text/json",
@@ -3688,7 +3688,7 @@
           "path": "https://www.bls.gov/opub/hom/lau/home.htm"
         }
       ],
-      "path": "unemployment.tsv",
+      "path": "data/unemployment.tsv",
       "scheme": "file",
       "format": "tsv",
       "mediatype": "text/tsv",
@@ -3731,7 +3731,7 @@
           "title": "Generated Data"
         }
       ],
-      "path": "uniform-2d.json",
+      "path": "data/uniform-2d.json",
       "scheme": "file",
       "format": "json",
       "mediatype": "text/json",
@@ -3780,7 +3780,7 @@
           "path": "https://www.census.gov/geographies/mapping-files/time-series/geo/cartographic-boundary.html"
         }
       ],
-      "path": "us-10m.json",
+      "path": "data/us-10m.json",
       "scheme": "file",
       "format": "topojson",
       "mediatype": "text/topojson",
@@ -3806,7 +3806,7 @@
           "path": "https://www.bls.gov/ces/"
         }
       ],
-      "path": "us-employment.csv",
+      "path": "data/us-employment.csv",
       "scheme": "file",
       "format": "csv",
       "mediatype": "text/csv",
@@ -3937,7 +3937,7 @@
           "path": "https://www.usgs.gov/programs/national-geospatial-program/national-map"
         }
       ],
-      "path": "us-state-capitals.json",
+      "path": "data/us-state-capitals.json",
       "scheme": "file",
       "format": "json",
       "mediatype": "text/json",
@@ -3981,7 +3981,7 @@
           "path": "https://stat.ethz.ch/R-manual/R-patched/library/datasets/html/volcano.html"
         }
       ],
-      "path": "volcano.json",
+      "path": "data/volcano.json",
       "scheme": "file",
       "format": "json",
       "mediatype": "text/json",
@@ -4007,7 +4007,7 @@
           "path": "http://www.ncdc.noaa.gov/cdo-web/datatools/findstation"
         }
       ],
-      "path": "weather.csv",
+      "path": "data/weather.csv",
       "scheme": "file",
       "format": "csv",
       "mediatype": "text/csv",
@@ -4066,7 +4066,7 @@
       "type": "json",
       "title": "Example temperatures with normals, records and forecasts",
       "description": "Instructional dataset showing actual and predicted temperature data.\n\n> [!IMPORTANT]\n> Named `weather.json` in previous versions (`v1.4.0` - `v2.11.0`).\n",
-      "path": "weekly-weather.json",
+      "path": "data/weekly-weather.json",
       "scheme": "file",
       "format": "json",
       "mediatype": "text/json",
@@ -4092,7 +4092,7 @@
           "path": "https://commons.wikimedia.org/wiki/File:Chart_Showing_at_One_View_the_Price_of_the_Quarter_of_Wheat,_and_Wages_of_Labour_by_the_Week,_from_1565_to_1821.png"
         }
       ],
-      "path": "wheat.json",
+      "path": "data/wheat.json",
       "scheme": "file",
       "format": "json",
       "mediatype": "text/json",
@@ -4126,7 +4126,7 @@
       "type": "table",
       "title": "Simulated wind vectors over northwestern Europe",
       "description": "Simulated wind patterns over northwestern Europe.",
-      "path": "windvectors.csv",
+      "path": "data/windvectors.csv",
       "scheme": "file",
       "format": "csv",
       "mediatype": "text/csv",
@@ -4185,7 +4185,7 @@
           "path": "https://www.naturalearthdata.com/downloads/110m-cultural-vectors/110m-admin-0-countries/"
         }
       ],
-      "path": "world-110m.json",
+      "path": "data/world-110m.json",
       "scheme": "file",
       "format": "topojson",
       "mediatype": "text/topojson",
@@ -4211,7 +4211,7 @@
           "path": "https://download.geonames.org/export/zip/"
         }
       ],
-      "path": "zipcodes.csv",
+      "path": "data/zipcodes.csv",
       "scheme": "file",
       "format": "csv",
       "mediatype": "text/csv",
