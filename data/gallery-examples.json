@@ -2367,7 +2367,7 @@
     "gallery_name": "vega",
     "example_name": "Airport Connections",
     "example_url": "https://vega.github.io/vega/examples/airport-connections/",
-    "spec_url": "https://cdn.jsdelivr.net/gh/vega/vega@fdd9ab9d4faf48553c8dfdbcaf7284f485504aaf/docs/examples/airport-connections.vg.json",
+    "spec_url": "https://cdn.jsdelivr.net/gh/vega/vega@778beb62be5b2ef404098ce2ac86483bb0c67c85/docs/examples/airport-connections.vg.json",
     "categories": [
       "Network Diagrams"
     ],
@@ -2382,7 +2382,7 @@
     "gallery_name": "vega",
     "example_name": "Annual Precipitation",
     "example_url": "https://vega.github.io/vega/examples/annual-precipitation/",
-    "spec_url": "https://cdn.jsdelivr.net/gh/vega/vega@fdd9ab9d4faf48553c8dfdbcaf7284f485504aaf/docs/examples/annual-precipitation.vg.json",
+    "spec_url": "https://cdn.jsdelivr.net/gh/vega/vega@778beb62be5b2ef404098ce2ac86483bb0c67c85/docs/examples/annual-precipitation.vg.json",
     "categories": [
       "Geographic Maps"
     ],
@@ -2396,7 +2396,7 @@
     "gallery_name": "vega",
     "example_name": "Annual Temperature",
     "example_url": "https://vega.github.io/vega/examples/annual-temperature/",
-    "spec_url": "https://cdn.jsdelivr.net/gh/vega/vega@fdd9ab9d4faf48553c8dfdbcaf7284f485504aaf/docs/examples/annual-temperature.vg.json",
+    "spec_url": "https://cdn.jsdelivr.net/gh/vega/vega@778beb62be5b2ef404098ce2ac86483bb0c67c85/docs/examples/annual-temperature.vg.json",
     "categories": [
       "Custom Designs"
     ],
@@ -2409,7 +2409,7 @@
     "gallery_name": "vega",
     "example_name": "Arc Diagram",
     "example_url": "https://vega.github.io/vega/examples/arc-diagram/",
-    "spec_url": "https://cdn.jsdelivr.net/gh/vega/vega@fdd9ab9d4faf48553c8dfdbcaf7284f485504aaf/docs/examples/arc-diagram.vg.json",
+    "spec_url": "https://cdn.jsdelivr.net/gh/vega/vega@778beb62be5b2ef404098ce2ac86483bb0c67c85/docs/examples/arc-diagram.vg.json",
     "categories": [
       "Network Diagrams"
     ],
@@ -2422,7 +2422,7 @@
     "gallery_name": "vega",
     "example_name": "Area Chart",
     "example_url": "https://vega.github.io/vega/examples/area-chart/",
-    "spec_url": "https://cdn.jsdelivr.net/gh/vega/vega@fdd9ab9d4faf48553c8dfdbcaf7284f485504aaf/docs/examples/area-chart.vg.json",
+    "spec_url": "https://cdn.jsdelivr.net/gh/vega/vega@778beb62be5b2ef404098ce2ac86483bb0c67c85/docs/examples/area-chart.vg.json",
     "categories": [
       "Line & Area Charts"
     ],
@@ -2433,7 +2433,7 @@
     "gallery_name": "vega",
     "example_name": "Bar Chart",
     "example_url": "https://vega.github.io/vega/examples/bar-chart/",
-    "spec_url": "https://cdn.jsdelivr.net/gh/vega/vega@fdd9ab9d4faf48553c8dfdbcaf7284f485504aaf/docs/examples/bar-chart.vg.json",
+    "spec_url": "https://cdn.jsdelivr.net/gh/vega/vega@778beb62be5b2ef404098ce2ac86483bb0c67c85/docs/examples/bar-chart.vg.json",
     "categories": [
       "Bar Charts"
     ],
@@ -2444,7 +2444,7 @@
     "gallery_name": "vega",
     "example_name": "Bar and Line Chart",
     "example_url": "https://vega.github.io/vega/examples/bar-line-toggle/",
-    "spec_url": "https://cdn.jsdelivr.net/gh/vega/vega@fdd9ab9d4faf48553c8dfdbcaf7284f485504aaf/docs/examples/bar-line-toggle.vg.json",
+    "spec_url": "https://cdn.jsdelivr.net/gh/vega/vega@778beb62be5b2ef404098ce2ac86483bb0c67c85/docs/examples/bar-line-toggle.vg.json",
     "categories": [
       "Interaction Techniques"
     ],
@@ -2455,7 +2455,7 @@
     "gallery_name": "vega",
     "example_name": "Barley Trellis Plot",
     "example_url": "https://vega.github.io/vega/examples/barley-trellis-plot/",
-    "spec_url": "https://cdn.jsdelivr.net/gh/vega/vega@fdd9ab9d4faf48553c8dfdbcaf7284f485504aaf/docs/examples/barley-trellis-plot.vg.json",
+    "spec_url": "https://cdn.jsdelivr.net/gh/vega/vega@778beb62be5b2ef404098ce2ac86483bb0c67c85/docs/examples/barley-trellis-plot.vg.json",
     "categories": [
       "Scatter Plots"
     ],
@@ -2468,7 +2468,7 @@
     "gallery_name": "vega",
     "example_name": "Beeswarm Plot",
     "example_url": "https://vega.github.io/vega/examples/beeswarm-plot/",
-    "spec_url": "https://cdn.jsdelivr.net/gh/vega/vega@fdd9ab9d4faf48553c8dfdbcaf7284f485504aaf/docs/examples/beeswarm-plot.vg.json",
+    "spec_url": "https://cdn.jsdelivr.net/gh/vega/vega@778beb62be5b2ef404098ce2ac86483bb0c67c85/docs/examples/beeswarm-plot.vg.json",
     "categories": [
       "Other Chart Types"
     ],
@@ -2481,7 +2481,7 @@
     "gallery_name": "vega",
     "example_name": "Binned Scatter Plot",
     "example_url": "https://vega.github.io/vega/examples/binned-scatter-plot/",
-    "spec_url": "https://cdn.jsdelivr.net/gh/vega/vega@fdd9ab9d4faf48553c8dfdbcaf7284f485504aaf/docs/examples/binned-scatter-plot.vg.json",
+    "spec_url": "https://cdn.jsdelivr.net/gh/vega/vega@778beb62be5b2ef404098ce2ac86483bb0c67c85/docs/examples/binned-scatter-plot.vg.json",
     "categories": [
       "Distributions"
     ],
@@ -2492,9 +2492,22 @@
   },
   {
     "gallery_name": "vega",
+    "example_name": "BioFabric",
+    "example_url": "https://vega.github.io/vega/examples/biofabric/",
+    "spec_url": "https://cdn.jsdelivr.net/gh/vega/vega@778beb62be5b2ef404098ce2ac86483bb0c67c85/docs/examples/biofabric.vg.json",
+    "categories": [
+      "Network Diagrams"
+    ],
+    "description": "A BioFabric diagram of character co-occurrences in Les Misérables.",
+    "datasets": [
+      "miserables"
+    ]
+  },
+  {
+    "gallery_name": "vega",
     "example_name": "Box Plot",
     "example_url": "https://vega.github.io/vega/examples/box-plot/",
-    "spec_url": "https://cdn.jsdelivr.net/gh/vega/vega@fdd9ab9d4faf48553c8dfdbcaf7284f485504aaf/docs/examples/box-plot.vg.json",
+    "spec_url": "https://cdn.jsdelivr.net/gh/vega/vega@778beb62be5b2ef404098ce2ac86483bb0c67c85/docs/examples/box-plot.vg.json",
     "categories": [
       "Distributions"
     ],
@@ -2507,7 +2520,7 @@
     "gallery_name": "vega",
     "example_name": "Brushing Scatter Plots",
     "example_url": "https://vega.github.io/vega/examples/brushing-scatter-plots/",
-    "spec_url": "https://cdn.jsdelivr.net/gh/vega/vega@fdd9ab9d4faf48553c8dfdbcaf7284f485504aaf/docs/examples/brushing-scatter-plots.vg.json",
+    "spec_url": "https://cdn.jsdelivr.net/gh/vega/vega@778beb62be5b2ef404098ce2ac86483bb0c67c85/docs/examples/brushing-scatter-plots.vg.json",
     "categories": [
       "Interaction Techniques"
     ],
@@ -2520,7 +2533,7 @@
     "gallery_name": "vega",
     "example_name": "Budget Forecasts",
     "example_url": "https://vega.github.io/vega/examples/budget-forecasts/",
-    "spec_url": "https://cdn.jsdelivr.net/gh/vega/vega@fdd9ab9d4faf48553c8dfdbcaf7284f485504aaf/docs/examples/budget-forecasts.vg.json",
+    "spec_url": "https://cdn.jsdelivr.net/gh/vega/vega@778beb62be5b2ef404098ce2ac86483bb0c67c85/docs/examples/budget-forecasts.vg.json",
     "categories": [
       "Custom Designs"
     ],
@@ -2533,7 +2546,7 @@
     "gallery_name": "vega",
     "example_name": "Calendar",
     "example_url": "https://vega.github.io/vega/examples/calendar-view/",
-    "spec_url": "https://cdn.jsdelivr.net/gh/vega/vega@fdd9ab9d4faf48553c8dfdbcaf7284f485504aaf/docs/examples/calendar-view.vg.json",
+    "spec_url": "https://cdn.jsdelivr.net/gh/vega/vega@778beb62be5b2ef404098ce2ac86483bb0c67c85/docs/examples/calendar-view.vg.json",
     "categories": [
       "Other Chart Types"
     ],
@@ -2546,7 +2559,7 @@
     "gallery_name": "vega",
     "example_name": "Circle Packing",
     "example_url": "https://vega.github.io/vega/examples/circle-packing/",
-    "spec_url": "https://cdn.jsdelivr.net/gh/vega/vega@fdd9ab9d4faf48553c8dfdbcaf7284f485504aaf/docs/examples/circle-packing.vg.json",
+    "spec_url": "https://cdn.jsdelivr.net/gh/vega/vega@778beb62be5b2ef404098ce2ac86483bb0c67c85/docs/examples/circle-packing.vg.json",
     "categories": [
       "Tree Diagrams"
     ],
@@ -2559,7 +2572,7 @@
     "gallery_name": "vega",
     "example_name": "Clock",
     "example_url": "https://vega.github.io/vega/examples/clock/",
-    "spec_url": "https://cdn.jsdelivr.net/gh/vega/vega@fdd9ab9d4faf48553c8dfdbcaf7284f485504aaf/docs/examples/clock.vg.json",
+    "spec_url": "https://cdn.jsdelivr.net/gh/vega/vega@778beb62be5b2ef404098ce2ac86483bb0c67c85/docs/examples/clock.vg.json",
     "categories": [
       "Custom Designs"
     ],
@@ -2570,7 +2583,7 @@
     "gallery_name": "vega",
     "example_name": "Connected Scatter Plot",
     "example_url": "https://vega.github.io/vega/examples/connected-scatter-plot/",
-    "spec_url": "https://cdn.jsdelivr.net/gh/vega/vega@fdd9ab9d4faf48553c8dfdbcaf7284f485504aaf/docs/examples/connected-scatter-plot.vg.json",
+    "spec_url": "https://cdn.jsdelivr.net/gh/vega/vega@778beb62be5b2ef404098ce2ac86483bb0c67c85/docs/examples/connected-scatter-plot.vg.json",
     "categories": [
       "Scatter Plots"
     ],
@@ -2583,7 +2596,7 @@
     "gallery_name": "vega",
     "example_name": "Contour Plot",
     "example_url": "https://vega.github.io/vega/examples/contour-plot/",
-    "spec_url": "https://cdn.jsdelivr.net/gh/vega/vega@fdd9ab9d4faf48553c8dfdbcaf7284f485504aaf/docs/examples/contour-plot.vg.json",
+    "spec_url": "https://cdn.jsdelivr.net/gh/vega/vega@778beb62be5b2ef404098ce2ac86483bb0c67c85/docs/examples/contour-plot.vg.json",
     "categories": [
       "Distributions"
     ],
@@ -2596,7 +2609,7 @@
     "gallery_name": "vega",
     "example_name": "County Unemployment",
     "example_url": "https://vega.github.io/vega/examples/county-unemployment/",
-    "spec_url": "https://cdn.jsdelivr.net/gh/vega/vega@fdd9ab9d4faf48553c8dfdbcaf7284f485504aaf/docs/examples/county-unemployment.vg.json",
+    "spec_url": "https://cdn.jsdelivr.net/gh/vega/vega@778beb62be5b2ef404098ce2ac86483bb0c67c85/docs/examples/county-unemployment.vg.json",
     "categories": [
       "Geographic Maps"
     ],
@@ -2610,7 +2623,7 @@
     "gallery_name": "vega",
     "example_name": "Crossfilter Flights",
     "example_url": "https://vega.github.io/vega/examples/crossfilter-flights/",
-    "spec_url": "https://cdn.jsdelivr.net/gh/vega/vega@fdd9ab9d4faf48553c8dfdbcaf7284f485504aaf/docs/examples/crossfilter-flights.vg.json",
+    "spec_url": "https://cdn.jsdelivr.net/gh/vega/vega@778beb62be5b2ef404098ce2ac86483bb0c67c85/docs/examples/crossfilter-flights.vg.json",
     "categories": [
       "Interaction Techniques"
     ],
@@ -2623,7 +2636,7 @@
     "gallery_name": "vega",
     "example_name": "Custom Tooltip",
     "example_url": "https://vega.github.io/vega/examples/map-with-tooltip/",
-    "spec_url": "https://cdn.jsdelivr.net/gh/vega/vega@fdd9ab9d4faf48553c8dfdbcaf7284f485504aaf/docs/examples/map-with-tooltip.vg.json",
+    "spec_url": "https://cdn.jsdelivr.net/gh/vega/vega@778beb62be5b2ef404098ce2ac86483bb0c67c85/docs/examples/map-with-tooltip.vg.json",
     "categories": [
       "Interaction Techniques"
     ],
@@ -2637,7 +2650,7 @@
     "gallery_name": "vega",
     "example_name": "Density Heatmaps",
     "example_url": "https://vega.github.io/vega/examples/density-heatmaps/",
-    "spec_url": "https://cdn.jsdelivr.net/gh/vega/vega@fdd9ab9d4faf48553c8dfdbcaf7284f485504aaf/docs/examples/density-heatmaps.vg.json",
+    "spec_url": "https://cdn.jsdelivr.net/gh/vega/vega@778beb62be5b2ef404098ce2ac86483bb0c67c85/docs/examples/density-heatmaps.vg.json",
     "categories": [
       "Other Chart Types"
     ],
@@ -2650,7 +2663,7 @@
     "gallery_name": "vega",
     "example_name": "Distortion Comparison",
     "example_url": "https://vega.github.io/vega/examples/distortion-comparison/",
-    "spec_url": "https://cdn.jsdelivr.net/gh/vega/vega@fdd9ab9d4faf48553c8dfdbcaf7284f485504aaf/docs/examples/distortion-comparison.vg.json",
+    "spec_url": "https://cdn.jsdelivr.net/gh/vega/vega@778beb62be5b2ef404098ce2ac86483bb0c67c85/docs/examples/distortion-comparison.vg.json",
     "categories": [
       "Geographic Maps"
     ],
@@ -2663,7 +2676,7 @@
     "gallery_name": "vega",
     "example_name": "Donut Chart",
     "example_url": "https://vega.github.io/vega/examples/donut-chart/",
-    "spec_url": "https://cdn.jsdelivr.net/gh/vega/vega@fdd9ab9d4faf48553c8dfdbcaf7284f485504aaf/docs/examples/donut-chart.vg.json",
+    "spec_url": "https://cdn.jsdelivr.net/gh/vega/vega@778beb62be5b2ef404098ce2ac86483bb0c67c85/docs/examples/donut-chart.vg.json",
     "categories": [
       "Circular Charts"
     ],
@@ -2674,7 +2687,7 @@
     "gallery_name": "vega",
     "example_name": "Dorling Cartogram",
     "example_url": "https://vega.github.io/vega/examples/dorling-cartogram/",
-    "spec_url": "https://cdn.jsdelivr.net/gh/vega/vega@fdd9ab9d4faf48553c8dfdbcaf7284f485504aaf/docs/examples/dorling-cartogram.vg.json",
+    "spec_url": "https://cdn.jsdelivr.net/gh/vega/vega@778beb62be5b2ef404098ce2ac86483bb0c67c85/docs/examples/dorling-cartogram.vg.json",
     "categories": [
       "Geographic Maps"
     ],
@@ -2688,7 +2701,7 @@
     "gallery_name": "vega",
     "example_name": "Dot Plot",
     "example_url": "https://vega.github.io/vega/examples/dot-plot/",
-    "spec_url": "https://cdn.jsdelivr.net/gh/vega/vega@fdd9ab9d4faf48553c8dfdbcaf7284f485504aaf/docs/examples/dot-plot.vg.json",
+    "spec_url": "https://cdn.jsdelivr.net/gh/vega/vega@778beb62be5b2ef404098ce2ac86483bb0c67c85/docs/examples/dot-plot.vg.json",
     "categories": [
       "Distributions"
     ],
@@ -2699,7 +2712,7 @@
     "gallery_name": "vega",
     "example_name": "Earthquakes",
     "example_url": "https://vega.github.io/vega/examples/earthquakes/",
-    "spec_url": "https://cdn.jsdelivr.net/gh/vega/vega@fdd9ab9d4faf48553c8dfdbcaf7284f485504aaf/docs/examples/earthquakes.vg.json",
+    "spec_url": "https://cdn.jsdelivr.net/gh/vega/vega@778beb62be5b2ef404098ce2ac86483bb0c67c85/docs/examples/earthquakes.vg.json",
     "categories": [
       "Geographic Maps"
     ],
@@ -2713,7 +2726,7 @@
     "gallery_name": "vega",
     "example_name": "Edge Bundling",
     "example_url": "https://vega.github.io/vega/examples/edge-bundling/",
-    "spec_url": "https://cdn.jsdelivr.net/gh/vega/vega@fdd9ab9d4faf48553c8dfdbcaf7284f485504aaf/docs/examples/edge-bundling.vg.json",
+    "spec_url": "https://cdn.jsdelivr.net/gh/vega/vega@778beb62be5b2ef404098ce2ac86483bb0c67c85/docs/examples/edge-bundling.vg.json",
     "categories": [
       "Network Diagrams"
     ],
@@ -2727,7 +2740,7 @@
     "gallery_name": "vega",
     "example_name": "Error Bars",
     "example_url": "https://vega.github.io/vega/examples/error-bars/",
-    "spec_url": "https://cdn.jsdelivr.net/gh/vega/vega@fdd9ab9d4faf48553c8dfdbcaf7284f485504aaf/docs/examples/error-bars.vg.json",
+    "spec_url": "https://cdn.jsdelivr.net/gh/vega/vega@778beb62be5b2ef404098ce2ac86483bb0c67c85/docs/examples/error-bars.vg.json",
     "categories": [
       "Scatter Plots"
     ],
@@ -2740,7 +2753,7 @@
     "gallery_name": "vega",
     "example_name": "Falkensee Population",
     "example_url": "https://vega.github.io/vega/examples/falkensee-population/",
-    "spec_url": "https://cdn.jsdelivr.net/gh/vega/vega@fdd9ab9d4faf48553c8dfdbcaf7284f485504aaf/docs/examples/falkensee-population.vg.json",
+    "spec_url": "https://cdn.jsdelivr.net/gh/vega/vega@778beb62be5b2ef404098ce2ac86483bb0c67c85/docs/examples/falkensee-population.vg.json",
     "categories": [
       "Custom Designs"
     ],
@@ -2751,7 +2764,7 @@
     "gallery_name": "vega",
     "example_name": "Flight Passengers",
     "example_url": "https://vega.github.io/vega/examples/flight-passengers/",
-    "spec_url": "https://cdn.jsdelivr.net/gh/vega/vega@fdd9ab9d4faf48553c8dfdbcaf7284f485504aaf/docs/examples/flight-passengers.vg.json",
+    "spec_url": "https://cdn.jsdelivr.net/gh/vega/vega@778beb62be5b2ef404098ce2ac86483bb0c67c85/docs/examples/flight-passengers.vg.json",
     "categories": [
       "Custom Designs"
     ],
@@ -2762,7 +2775,7 @@
     "gallery_name": "vega",
     "example_name": "Force Directed Layout",
     "example_url": "https://vega.github.io/vega/examples/force-directed-layout/",
-    "spec_url": "https://cdn.jsdelivr.net/gh/vega/vega@fdd9ab9d4faf48553c8dfdbcaf7284f485504aaf/docs/examples/force-directed-layout.vg.json",
+    "spec_url": "https://cdn.jsdelivr.net/gh/vega/vega@778beb62be5b2ef404098ce2ac86483bb0c67c85/docs/examples/force-directed-layout.vg.json",
     "categories": [
       "Network Diagrams"
     ],
@@ -2775,7 +2788,7 @@
     "gallery_name": "vega",
     "example_name": "Global Development",
     "example_url": "https://vega.github.io/vega/examples/global-development/",
-    "spec_url": "https://cdn.jsdelivr.net/gh/vega/vega@fdd9ab9d4faf48553c8dfdbcaf7284f485504aaf/docs/examples/global-development.vg.json",
+    "spec_url": "https://cdn.jsdelivr.net/gh/vega/vega@778beb62be5b2ef404098ce2ac86483bb0c67c85/docs/examples/global-development.vg.json",
     "categories": [
       "Interaction Techniques"
     ],
@@ -2788,7 +2801,7 @@
     "gallery_name": "vega",
     "example_name": "Grouped Bar Chart",
     "example_url": "https://vega.github.io/vega/examples/grouped-bar-chart/",
-    "spec_url": "https://cdn.jsdelivr.net/gh/vega/vega@fdd9ab9d4faf48553c8dfdbcaf7284f485504aaf/docs/examples/grouped-bar-chart.vg.json",
+    "spec_url": "https://cdn.jsdelivr.net/gh/vega/vega@778beb62be5b2ef404098ce2ac86483bb0c67c85/docs/examples/grouped-bar-chart.vg.json",
     "categories": [
       "Bar Charts"
     ],
@@ -2799,7 +2812,7 @@
     "gallery_name": "vega",
     "example_name": "Heatmap",
     "example_url": "https://vega.github.io/vega/examples/heatmap/",
-    "spec_url": "https://cdn.jsdelivr.net/gh/vega/vega@fdd9ab9d4faf48553c8dfdbcaf7284f485504aaf/docs/examples/heatmap.vg.json",
+    "spec_url": "https://cdn.jsdelivr.net/gh/vega/vega@778beb62be5b2ef404098ce2ac86483bb0c67c85/docs/examples/heatmap.vg.json",
     "categories": [
       "Other Chart Types"
     ],
@@ -2812,7 +2825,7 @@
     "gallery_name": "vega",
     "example_name": "Histogram",
     "example_url": "https://vega.github.io/vega/examples/histogram/",
-    "spec_url": "https://cdn.jsdelivr.net/gh/vega/vega@fdd9ab9d4faf48553c8dfdbcaf7284f485504aaf/docs/examples/histogram.vg.json",
+    "spec_url": "https://cdn.jsdelivr.net/gh/vega/vega@778beb62be5b2ef404098ce2ac86483bb0c67c85/docs/examples/histogram.vg.json",
     "categories": [
       "Distributions"
     ],
@@ -2825,7 +2838,7 @@
     "gallery_name": "vega",
     "example_name": "Histogram Null Values",
     "example_url": "https://vega.github.io/vega/examples/histogram-null-values/",
-    "spec_url": "https://cdn.jsdelivr.net/gh/vega/vega@fdd9ab9d4faf48553c8dfdbcaf7284f485504aaf/docs/examples/histogram-null-values.vg.json",
+    "spec_url": "https://cdn.jsdelivr.net/gh/vega/vega@778beb62be5b2ef404098ce2ac86483bb0c67c85/docs/examples/histogram-null-values.vg.json",
     "categories": [
       "Distributions"
     ],
@@ -2838,7 +2851,7 @@
     "gallery_name": "vega",
     "example_name": "Horizon Graph",
     "example_url": "https://vega.github.io/vega/examples/horizon-graph/",
-    "spec_url": "https://cdn.jsdelivr.net/gh/vega/vega@fdd9ab9d4faf48553c8dfdbcaf7284f485504aaf/docs/examples/horizon-graph.vg.json",
+    "spec_url": "https://cdn.jsdelivr.net/gh/vega/vega@778beb62be5b2ef404098ce2ac86483bb0c67c85/docs/examples/horizon-graph.vg.json",
     "categories": [
       "Line & Area Charts"
     ],
@@ -2849,7 +2862,7 @@
     "gallery_name": "vega",
     "example_name": "Hypothetical Outcome Plots (HOPs)",
     "example_url": "https://vega.github.io/vega/examples/hypothetical-outcome-plots/",
-    "spec_url": "https://cdn.jsdelivr.net/gh/vega/vega@fdd9ab9d4faf48553c8dfdbcaf7284f485504aaf/docs/examples/hypothetical-outcome-plots.vg.json",
+    "spec_url": "https://cdn.jsdelivr.net/gh/vega/vega@778beb62be5b2ef404098ce2ac86483bb0c67c85/docs/examples/hypothetical-outcome-plots.vg.json",
     "categories": [
       "Distributions"
     ],
@@ -2860,7 +2873,7 @@
     "gallery_name": "vega",
     "example_name": "Interactive Legend",
     "example_url": "https://vega.github.io/vega/examples/interactive-legend/",
-    "spec_url": "https://cdn.jsdelivr.net/gh/vega/vega@fdd9ab9d4faf48553c8dfdbcaf7284f485504aaf/docs/examples/interactive-legend.vg.json",
+    "spec_url": "https://cdn.jsdelivr.net/gh/vega/vega@778beb62be5b2ef404098ce2ac86483bb0c67c85/docs/examples/interactive-legend.vg.json",
     "categories": [
       "Interaction Techniques"
     ],
@@ -2873,7 +2886,7 @@
     "gallery_name": "vega",
     "example_name": "Job Voyager",
     "example_url": "https://vega.github.io/vega/examples/job-voyager/",
-    "spec_url": "https://cdn.jsdelivr.net/gh/vega/vega@fdd9ab9d4faf48553c8dfdbcaf7284f485504aaf/docs/examples/job-voyager.vg.json",
+    "spec_url": "https://cdn.jsdelivr.net/gh/vega/vega@778beb62be5b2ef404098ce2ac86483bb0c67c85/docs/examples/job-voyager.vg.json",
     "categories": [
       "Line & Area Charts"
     ],
@@ -2886,7 +2899,7 @@
     "gallery_name": "vega",
     "example_name": "Labeled Scatter Plot",
     "example_url": "https://vega.github.io/vega/examples/labeled-scatter-plot/",
-    "spec_url": "https://cdn.jsdelivr.net/gh/vega/vega@fdd9ab9d4faf48553c8dfdbcaf7284f485504aaf/docs/examples/labeled-scatter-plot.vg.json",
+    "spec_url": "https://cdn.jsdelivr.net/gh/vega/vega@778beb62be5b2ef404098ce2ac86483bb0c67c85/docs/examples/labeled-scatter-plot.vg.json",
     "categories": [
       "Scatter Plots"
     ],
@@ -2899,7 +2912,7 @@
     "gallery_name": "vega",
     "example_name": "Labelled Donut Chart",
     "example_url": "https://vega.github.io/vega/examples/donut-chart-labelled/",
-    "spec_url": "https://cdn.jsdelivr.net/gh/vega/vega@fdd9ab9d4faf48553c8dfdbcaf7284f485504aaf/docs/examples/donut-chart-labelled.vg.json",
+    "spec_url": "https://cdn.jsdelivr.net/gh/vega/vega@778beb62be5b2ef404098ce2ac86483bb0c67c85/docs/examples/donut-chart-labelled.vg.json",
     "categories": [
       "Circular Charts"
     ],
@@ -2910,7 +2923,7 @@
     "gallery_name": "vega",
     "example_name": "Line Chart",
     "example_url": "https://vega.github.io/vega/examples/line-chart/",
-    "spec_url": "https://cdn.jsdelivr.net/gh/vega/vega@fdd9ab9d4faf48553c8dfdbcaf7284f485504aaf/docs/examples/line-chart.vg.json",
+    "spec_url": "https://cdn.jsdelivr.net/gh/vega/vega@778beb62be5b2ef404098ce2ac86483bb0c67c85/docs/examples/line-chart.vg.json",
     "categories": [
       "Line & Area Charts"
     ],
@@ -2921,7 +2934,7 @@
     "gallery_name": "vega",
     "example_name": "Loess Regression",
     "example_url": "https://vega.github.io/vega/examples/loess-regression/",
-    "spec_url": "https://cdn.jsdelivr.net/gh/vega/vega@fdd9ab9d4faf48553c8dfdbcaf7284f485504aaf/docs/examples/loess-regression.vg.json",
+    "spec_url": "https://cdn.jsdelivr.net/gh/vega/vega@778beb62be5b2ef404098ce2ac86483bb0c67c85/docs/examples/loess-regression.vg.json",
     "categories": [
       "Scatter Plots"
     ],
@@ -2934,7 +2947,7 @@
     "gallery_name": "vega",
     "example_name": "Nested Bar Chart",
     "example_url": "https://vega.github.io/vega/examples/nested-bar-chart/",
-    "spec_url": "https://cdn.jsdelivr.net/gh/vega/vega@fdd9ab9d4faf48553c8dfdbcaf7284f485504aaf/docs/examples/nested-bar-chart.vg.json",
+    "spec_url": "https://cdn.jsdelivr.net/gh/vega/vega@778beb62be5b2ef404098ce2ac86483bb0c67c85/docs/examples/nested-bar-chart.vg.json",
     "categories": [
       "Bar Charts"
     ],
@@ -2945,7 +2958,7 @@
     "gallery_name": "vega",
     "example_name": "Overview Plus Detail",
     "example_url": "https://vega.github.io/vega/examples/overview-plus-detail/",
-    "spec_url": "https://cdn.jsdelivr.net/gh/vega/vega@fdd9ab9d4faf48553c8dfdbcaf7284f485504aaf/docs/examples/overview-plus-detail.vg.json",
+    "spec_url": "https://cdn.jsdelivr.net/gh/vega/vega@778beb62be5b2ef404098ce2ac86483bb0c67c85/docs/examples/overview-plus-detail.vg.json",
     "categories": [
       "Interaction Techniques"
     ],
@@ -2958,7 +2971,7 @@
     "gallery_name": "vega",
     "example_name": "Packed Bubble Chart",
     "example_url": "https://vega.github.io/vega/examples/packed-bubble-chart/",
-    "spec_url": "https://cdn.jsdelivr.net/gh/vega/vega@fdd9ab9d4faf48553c8dfdbcaf7284f485504aaf/docs/examples/packed-bubble-chart.vg.json",
+    "spec_url": "https://cdn.jsdelivr.net/gh/vega/vega@778beb62be5b2ef404098ce2ac86483bb0c67c85/docs/examples/packed-bubble-chart.vg.json",
     "categories": [
       "Other Chart Types"
     ],
@@ -2969,7 +2982,7 @@
     "gallery_name": "vega",
     "example_name": "Pacman",
     "example_url": "https://vega.github.io/vega/examples/pacman/",
-    "spec_url": "https://cdn.jsdelivr.net/gh/vega/vega@fdd9ab9d4faf48553c8dfdbcaf7284f485504aaf/docs/examples/pacman.vg.json",
+    "spec_url": "https://cdn.jsdelivr.net/gh/vega/vega@778beb62be5b2ef404098ce2ac86483bb0c67c85/docs/examples/pacman.vg.json",
     "categories": [
       "Interaction Techniques"
     ],
@@ -2980,7 +2993,7 @@
     "gallery_name": "vega",
     "example_name": "Parallel Coordinates",
     "example_url": "https://vega.github.io/vega/examples/parallel-coordinates/",
-    "spec_url": "https://cdn.jsdelivr.net/gh/vega/vega@fdd9ab9d4faf48553c8dfdbcaf7284f485504aaf/docs/examples/parallel-coordinates.vg.json",
+    "spec_url": "https://cdn.jsdelivr.net/gh/vega/vega@778beb62be5b2ef404098ce2ac86483bb0c67c85/docs/examples/parallel-coordinates.vg.json",
     "categories": [
       "Other Chart Types"
     ],
@@ -2993,7 +3006,7 @@
     "gallery_name": "vega",
     "example_name": "Parallel Coordinates (Interactive)",
     "example_url": "https://vega.github.io/vega/examples/parallel-coordinates-interactive/",
-    "spec_url": "https://cdn.jsdelivr.net/gh/vega/vega@fdd9ab9d4faf48553c8dfdbcaf7284f485504aaf/docs/examples/parallel-coordinates-interactive.vg.json",
+    "spec_url": "https://cdn.jsdelivr.net/gh/vega/vega@778beb62be5b2ef404098ce2ac86483bb0c67c85/docs/examples/parallel-coordinates-interactive.vg.json",
     "categories": [
       "Other Chart Types"
     ],
@@ -3006,7 +3019,7 @@
     "gallery_name": "vega",
     "example_name": "Pi Monte Carlo",
     "example_url": "https://vega.github.io/vega/examples/pi-monte-carlo/",
-    "spec_url": "https://cdn.jsdelivr.net/gh/vega/vega@fdd9ab9d4faf48553c8dfdbcaf7284f485504aaf/docs/examples/pi-monte-carlo.vg.json",
+    "spec_url": "https://cdn.jsdelivr.net/gh/vega/vega@778beb62be5b2ef404098ce2ac86483bb0c67c85/docs/examples/pi-monte-carlo.vg.json",
     "categories": [
       "Interaction Techniques"
     ],
@@ -3017,7 +3030,7 @@
     "gallery_name": "vega",
     "example_name": "Pie Chart",
     "example_url": "https://vega.github.io/vega/examples/pie-chart/",
-    "spec_url": "https://cdn.jsdelivr.net/gh/vega/vega@fdd9ab9d4faf48553c8dfdbcaf7284f485504aaf/docs/examples/pie-chart.vg.json",
+    "spec_url": "https://cdn.jsdelivr.net/gh/vega/vega@778beb62be5b2ef404098ce2ac86483bb0c67c85/docs/examples/pie-chart.vg.json",
     "categories": [
       "Circular Charts"
     ],
@@ -3028,7 +3041,7 @@
     "gallery_name": "vega",
     "example_name": "Platformer",
     "example_url": "https://vega.github.io/vega/examples/platformer/",
-    "spec_url": "https://cdn.jsdelivr.net/gh/vega/vega@fdd9ab9d4faf48553c8dfdbcaf7284f485504aaf/docs/examples/platformer.vg.json",
+    "spec_url": "https://cdn.jsdelivr.net/gh/vega/vega@778beb62be5b2ef404098ce2ac86483bb0c67c85/docs/examples/platformer.vg.json",
     "categories": [
       "Interaction Techniques"
     ],
@@ -3041,7 +3054,7 @@
     "gallery_name": "vega",
     "example_name": "Population Pyramid",
     "example_url": "https://vega.github.io/vega/examples/population-pyramid/",
-    "spec_url": "https://cdn.jsdelivr.net/gh/vega/vega@fdd9ab9d4faf48553c8dfdbcaf7284f485504aaf/docs/examples/population-pyramid.vg.json",
+    "spec_url": "https://cdn.jsdelivr.net/gh/vega/vega@778beb62be5b2ef404098ce2ac86483bb0c67c85/docs/examples/population-pyramid.vg.json",
     "categories": [
       "Bar Charts"
     ],
@@ -3054,7 +3067,7 @@
     "gallery_name": "vega",
     "example_name": "Probability Density",
     "example_url": "https://vega.github.io/vega/examples/probability-density/",
-    "spec_url": "https://cdn.jsdelivr.net/gh/vega/vega@fdd9ab9d4faf48553c8dfdbcaf7284f485504aaf/docs/examples/probability-density.vg.json",
+    "spec_url": "https://cdn.jsdelivr.net/gh/vega/vega@778beb62be5b2ef404098ce2ac86483bb0c67c85/docs/examples/probability-density.vg.json",
     "categories": [
       "Distributions"
     ],
@@ -3067,7 +3080,7 @@
     "gallery_name": "vega",
     "example_name": "Projections",
     "example_url": "https://vega.github.io/vega/examples/projections/",
-    "spec_url": "https://cdn.jsdelivr.net/gh/vega/vega@fdd9ab9d4faf48553c8dfdbcaf7284f485504aaf/docs/examples/projections.vg.json",
+    "spec_url": "https://cdn.jsdelivr.net/gh/vega/vega@778beb62be5b2ef404098ce2ac86483bb0c67c85/docs/examples/projections.vg.json",
     "categories": [
       "Geographic Maps"
     ],
@@ -3080,7 +3093,7 @@
     "gallery_name": "vega",
     "example_name": "Quantile Dot Plot",
     "example_url": "https://vega.github.io/vega/examples/quantile-dot-plot/",
-    "spec_url": "https://cdn.jsdelivr.net/gh/vega/vega@fdd9ab9d4faf48553c8dfdbcaf7284f485504aaf/docs/examples/quantile-dot-plot.vg.json",
+    "spec_url": "https://cdn.jsdelivr.net/gh/vega/vega@778beb62be5b2ef404098ce2ac86483bb0c67c85/docs/examples/quantile-dot-plot.vg.json",
     "categories": [
       "Distributions"
     ],
@@ -3091,7 +3104,7 @@
     "gallery_name": "vega",
     "example_name": "Quantile-Quantile Plot",
     "example_url": "https://vega.github.io/vega/examples/quantile-quantile-plot/",
-    "spec_url": "https://cdn.jsdelivr.net/gh/vega/vega@fdd9ab9d4faf48553c8dfdbcaf7284f485504aaf/docs/examples/quantile-quantile-plot.vg.json",
+    "spec_url": "https://cdn.jsdelivr.net/gh/vega/vega@778beb62be5b2ef404098ce2ac86483bb0c67c85/docs/examples/quantile-quantile-plot.vg.json",
     "categories": [
       "Distributions"
     ],
@@ -3105,7 +3118,7 @@
     "gallery_name": "vega",
     "example_name": "Radar Chart",
     "example_url": "https://vega.github.io/vega/examples/radar-chart/",
-    "spec_url": "https://cdn.jsdelivr.net/gh/vega/vega@fdd9ab9d4faf48553c8dfdbcaf7284f485504aaf/docs/examples/radar-chart.vg.json",
+    "spec_url": "https://cdn.jsdelivr.net/gh/vega/vega@778beb62be5b2ef404098ce2ac86483bb0c67c85/docs/examples/radar-chart.vg.json",
     "categories": [
       "Circular Charts"
     ],
@@ -3116,7 +3129,7 @@
     "gallery_name": "vega",
     "example_name": "Radial Plot",
     "example_url": "https://vega.github.io/vega/examples/radial-plot/",
-    "spec_url": "https://cdn.jsdelivr.net/gh/vega/vega@fdd9ab9d4faf48553c8dfdbcaf7284f485504aaf/docs/examples/radial-plot.vg.json",
+    "spec_url": "https://cdn.jsdelivr.net/gh/vega/vega@778beb62be5b2ef404098ce2ac86483bb0c67c85/docs/examples/radial-plot.vg.json",
     "categories": [
       "Circular Charts"
     ],
@@ -3127,7 +3140,7 @@
     "gallery_name": "vega",
     "example_name": "Radial Tree Layout",
     "example_url": "https://vega.github.io/vega/examples/radial-tree-layout/",
-    "spec_url": "https://cdn.jsdelivr.net/gh/vega/vega@fdd9ab9d4faf48553c8dfdbcaf7284f485504aaf/docs/examples/radial-tree-layout.vg.json",
+    "spec_url": "https://cdn.jsdelivr.net/gh/vega/vega@778beb62be5b2ef404098ce2ac86483bb0c67c85/docs/examples/radial-tree-layout.vg.json",
     "categories": [
       "Tree Diagrams"
     ],
@@ -3140,7 +3153,7 @@
     "gallery_name": "vega",
     "example_name": "Regression",
     "example_url": "https://vega.github.io/vega/examples/regression/",
-    "spec_url": "https://cdn.jsdelivr.net/gh/vega/vega@fdd9ab9d4faf48553c8dfdbcaf7284f485504aaf/docs/examples/regression.vg.json",
+    "spec_url": "https://cdn.jsdelivr.net/gh/vega/vega@778beb62be5b2ef404098ce2ac86483bb0c67c85/docs/examples/regression.vg.json",
     "categories": [
       "Scatter Plots"
     ],
@@ -3153,7 +3166,7 @@
     "gallery_name": "vega",
     "example_name": "Reorderable Matrix",
     "example_url": "https://vega.github.io/vega/examples/reorderable-matrix/",
-    "spec_url": "https://cdn.jsdelivr.net/gh/vega/vega@fdd9ab9d4faf48553c8dfdbcaf7284f485504aaf/docs/examples/reorderable-matrix.vg.json",
+    "spec_url": "https://cdn.jsdelivr.net/gh/vega/vega@778beb62be5b2ef404098ce2ac86483bb0c67c85/docs/examples/reorderable-matrix.vg.json",
     "categories": [
       "Network Diagrams"
     ],
@@ -3166,7 +3179,7 @@
     "gallery_name": "vega",
     "example_name": "Rotating Globe",
     "example_url": "https://vega.github.io/vega/examples/earthquakes-globe/",
-    "spec_url": "https://cdn.jsdelivr.net/gh/vega/vega@fdd9ab9d4faf48553c8dfdbcaf7284f485504aaf/docs/examples/earthquakes-globe.vg.json",
+    "spec_url": "https://cdn.jsdelivr.net/gh/vega/vega@778beb62be5b2ef404098ce2ac86483bb0c67c85/docs/examples/earthquakes-globe.vg.json",
     "categories": [
       "Custom Designs"
     ],
@@ -3180,7 +3193,7 @@
     "gallery_name": "vega",
     "example_name": "Scatter Plot",
     "example_url": "https://vega.github.io/vega/examples/scatter-plot/",
-    "spec_url": "https://cdn.jsdelivr.net/gh/vega/vega@fdd9ab9d4faf48553c8dfdbcaf7284f485504aaf/docs/examples/scatter-plot.vg.json",
+    "spec_url": "https://cdn.jsdelivr.net/gh/vega/vega@778beb62be5b2ef404098ce2ac86483bb0c67c85/docs/examples/scatter-plot.vg.json",
     "categories": [
       "Scatter Plots"
     ],
@@ -3193,7 +3206,7 @@
     "gallery_name": "vega",
     "example_name": "Scatter Plot Null Values",
     "example_url": "https://vega.github.io/vega/examples/scatter-plot-null-values/",
-    "spec_url": "https://cdn.jsdelivr.net/gh/vega/vega@fdd9ab9d4faf48553c8dfdbcaf7284f485504aaf/docs/examples/scatter-plot-null-values.vg.json",
+    "spec_url": "https://cdn.jsdelivr.net/gh/vega/vega@778beb62be5b2ef404098ce2ac86483bb0c67c85/docs/examples/scatter-plot-null-values.vg.json",
     "categories": [
       "Scatter Plots"
     ],
@@ -3206,7 +3219,7 @@
     "gallery_name": "vega",
     "example_name": "Serpentine Timeline",
     "example_url": "https://vega.github.io/vega/examples/serpentine-timeline/",
-    "spec_url": "https://cdn.jsdelivr.net/gh/vega/vega@fdd9ab9d4faf48553c8dfdbcaf7284f485504aaf/docs/examples/serpentine-timeline.vg.json",
+    "spec_url": "https://cdn.jsdelivr.net/gh/vega/vega@778beb62be5b2ef404098ce2ac86483bb0c67c85/docs/examples/serpentine-timeline.vg.json",
     "categories": [
       "Custom Designs"
     ],
@@ -3217,7 +3230,7 @@
     "gallery_name": "vega",
     "example_name": "Stacked Area Chart",
     "example_url": "https://vega.github.io/vega/examples/stacked-area-chart/",
-    "spec_url": "https://cdn.jsdelivr.net/gh/vega/vega@fdd9ab9d4faf48553c8dfdbcaf7284f485504aaf/docs/examples/stacked-area-chart.vg.json",
+    "spec_url": "https://cdn.jsdelivr.net/gh/vega/vega@778beb62be5b2ef404098ce2ac86483bb0c67c85/docs/examples/stacked-area-chart.vg.json",
     "categories": [
       "Line & Area Charts"
     ],
@@ -3228,7 +3241,7 @@
     "gallery_name": "vega",
     "example_name": "Stacked Bar Chart",
     "example_url": "https://vega.github.io/vega/examples/stacked-bar-chart/",
-    "spec_url": "https://cdn.jsdelivr.net/gh/vega/vega@fdd9ab9d4faf48553c8dfdbcaf7284f485504aaf/docs/examples/stacked-bar-chart.vg.json",
+    "spec_url": "https://cdn.jsdelivr.net/gh/vega/vega@778beb62be5b2ef404098ce2ac86483bb0c67c85/docs/examples/stacked-bar-chart.vg.json",
     "categories": [
       "Bar Charts"
     ],
@@ -3239,7 +3252,7 @@
     "gallery_name": "vega",
     "example_name": "Stock Index Chart",
     "example_url": "https://vega.github.io/vega/examples/stock-index-chart/",
-    "spec_url": "https://cdn.jsdelivr.net/gh/vega/vega@fdd9ab9d4faf48553c8dfdbcaf7284f485504aaf/docs/examples/stock-index-chart.vg.json",
+    "spec_url": "https://cdn.jsdelivr.net/gh/vega/vega@778beb62be5b2ef404098ce2ac86483bb0c67c85/docs/examples/stock-index-chart.vg.json",
     "categories": [
       "Interaction Techniques"
     ],
@@ -3252,7 +3265,7 @@
     "gallery_name": "vega",
     "example_name": "Sunburst",
     "example_url": "https://vega.github.io/vega/examples/sunburst/",
-    "spec_url": "https://cdn.jsdelivr.net/gh/vega/vega@fdd9ab9d4faf48553c8dfdbcaf7284f485504aaf/docs/examples/sunburst.vg.json",
+    "spec_url": "https://cdn.jsdelivr.net/gh/vega/vega@778beb62be5b2ef404098ce2ac86483bb0c67c85/docs/examples/sunburst.vg.json",
     "categories": [
       "Tree Diagrams"
     ],
@@ -3265,7 +3278,7 @@
     "gallery_name": "vega",
     "example_name": "Table with a Scrollbar",
     "example_url": "https://vega.github.io/vega/examples/table-scrollbar/",
-    "spec_url": "https://cdn.jsdelivr.net/gh/vega/vega@fdd9ab9d4faf48553c8dfdbcaf7284f485504aaf/docs/examples/table-scrollbar.vg.json",
+    "spec_url": "https://cdn.jsdelivr.net/gh/vega/vega@778beb62be5b2ef404098ce2ac86483bb0c67c85/docs/examples/table-scrollbar.vg.json",
     "categories": [
       "Interaction Techniques"
     ],
@@ -3276,7 +3289,7 @@
     "gallery_name": "vega",
     "example_name": "Time Units",
     "example_url": "https://vega.github.io/vega/examples/time-units/",
-    "spec_url": "https://cdn.jsdelivr.net/gh/vega/vega@fdd9ab9d4faf48553c8dfdbcaf7284f485504aaf/docs/examples/time-units.vg.json",
+    "spec_url": "https://cdn.jsdelivr.net/gh/vega/vega@778beb62be5b2ef404098ce2ac86483bb0c67c85/docs/examples/time-units.vg.json",
     "categories": [
       "Distributions"
     ],
@@ -3289,7 +3302,7 @@
     "gallery_name": "vega",
     "example_name": "Timelines",
     "example_url": "https://vega.github.io/vega/examples/timelines/",
-    "spec_url": "https://cdn.jsdelivr.net/gh/vega/vega@fdd9ab9d4faf48553c8dfdbcaf7284f485504aaf/docs/examples/timelines.vg.json",
+    "spec_url": "https://cdn.jsdelivr.net/gh/vega/vega@778beb62be5b2ef404098ce2ac86483bb0c67c85/docs/examples/timelines.vg.json",
     "categories": [
       "Custom Designs"
     ],
@@ -3300,7 +3313,7 @@
     "gallery_name": "vega",
     "example_name": "Top-K Plot",
     "example_url": "https://vega.github.io/vega/examples/top-k-plot/",
-    "spec_url": "https://cdn.jsdelivr.net/gh/vega/vega@fdd9ab9d4faf48553c8dfdbcaf7284f485504aaf/docs/examples/top-k-plot.vg.json",
+    "spec_url": "https://cdn.jsdelivr.net/gh/vega/vega@778beb62be5b2ef404098ce2ac86483bb0c67c85/docs/examples/top-k-plot.vg.json",
     "categories": [
       "Distributions"
     ],
@@ -3313,7 +3326,7 @@
     "gallery_name": "vega",
     "example_name": "Top-K Plot With Others",
     "example_url": "https://vega.github.io/vega/examples/top-k-plot-with-others/",
-    "spec_url": "https://cdn.jsdelivr.net/gh/vega/vega@fdd9ab9d4faf48553c8dfdbcaf7284f485504aaf/docs/examples/top-k-plot-with-others.vg.json",
+    "spec_url": "https://cdn.jsdelivr.net/gh/vega/vega@778beb62be5b2ef404098ce2ac86483bb0c67c85/docs/examples/top-k-plot-with-others.vg.json",
     "categories": [
       "Distributions"
     ],
@@ -3326,7 +3339,7 @@
     "gallery_name": "vega",
     "example_name": "Tree Layout",
     "example_url": "https://vega.github.io/vega/examples/tree-layout/",
-    "spec_url": "https://cdn.jsdelivr.net/gh/vega/vega@fdd9ab9d4faf48553c8dfdbcaf7284f485504aaf/docs/examples/tree-layout.vg.json",
+    "spec_url": "https://cdn.jsdelivr.net/gh/vega/vega@778beb62be5b2ef404098ce2ac86483bb0c67c85/docs/examples/tree-layout.vg.json",
     "categories": [
       "Tree Diagrams"
     ],
@@ -3339,7 +3352,7 @@
     "gallery_name": "vega",
     "example_name": "Treemap",
     "example_url": "https://vega.github.io/vega/examples/treemap/",
-    "spec_url": "https://cdn.jsdelivr.net/gh/vega/vega@fdd9ab9d4faf48553c8dfdbcaf7284f485504aaf/docs/examples/treemap.vg.json",
+    "spec_url": "https://cdn.jsdelivr.net/gh/vega/vega@778beb62be5b2ef404098ce2ac86483bb0c67c85/docs/examples/treemap.vg.json",
     "categories": [
       "Tree Diagrams"
     ],
@@ -3352,7 +3365,7 @@
     "gallery_name": "vega",
     "example_name": "U-District Cuisine",
     "example_url": "https://vega.github.io/vega/examples/u-district-cuisine/",
-    "spec_url": "https://cdn.jsdelivr.net/gh/vega/vega@fdd9ab9d4faf48553c8dfdbcaf7284f485504aaf/docs/examples/u-district-cuisine.vg.json",
+    "spec_url": "https://cdn.jsdelivr.net/gh/vega/vega@778beb62be5b2ef404098ce2ac86483bb0c67c85/docs/examples/u-district-cuisine.vg.json",
     "categories": [
       "Custom Designs"
     ],
@@ -3365,7 +3378,7 @@
     "gallery_name": "vega",
     "example_name": "Violin Plot",
     "example_url": "https://vega.github.io/vega/examples/violin-plot/",
-    "spec_url": "https://cdn.jsdelivr.net/gh/vega/vega@fdd9ab9d4faf48553c8dfdbcaf7284f485504aaf/docs/examples/violin-plot.vg.json",
+    "spec_url": "https://cdn.jsdelivr.net/gh/vega/vega@778beb62be5b2ef404098ce2ac86483bb0c67c85/docs/examples/violin-plot.vg.json",
     "categories": [
       "Distributions"
     ],
@@ -3378,7 +3391,7 @@
     "gallery_name": "vega",
     "example_name": "Volcano Contours",
     "example_url": "https://vega.github.io/vega/examples/volcano-contours/",
-    "spec_url": "https://cdn.jsdelivr.net/gh/vega/vega@fdd9ab9d4faf48553c8dfdbcaf7284f485504aaf/docs/examples/volcano-contours.vg.json",
+    "spec_url": "https://cdn.jsdelivr.net/gh/vega/vega@778beb62be5b2ef404098ce2ac86483bb0c67c85/docs/examples/volcano-contours.vg.json",
     "categories": [
       "Geographic Maps"
     ],
@@ -3391,7 +3404,7 @@
     "gallery_name": "vega",
     "example_name": "Warming Stripes",
     "example_url": "https://vega.github.io/vega/examples/warming-stripes/",
-    "spec_url": "https://cdn.jsdelivr.net/gh/vega/vega@fdd9ab9d4faf48553c8dfdbcaf7284f485504aaf/docs/examples/warming-stripes.vg.json",
+    "spec_url": "https://cdn.jsdelivr.net/gh/vega/vega@778beb62be5b2ef404098ce2ac86483bb0c67c85/docs/examples/warming-stripes.vg.json",
     "categories": [
       "Custom Designs"
     ],
@@ -3404,7 +3417,7 @@
     "gallery_name": "vega",
     "example_name": "Watch",
     "example_url": "https://vega.github.io/vega/examples/watch/",
-    "spec_url": "https://cdn.jsdelivr.net/gh/vega/vega@fdd9ab9d4faf48553c8dfdbcaf7284f485504aaf/docs/examples/watch.vg.json",
+    "spec_url": "https://cdn.jsdelivr.net/gh/vega/vega@778beb62be5b2ef404098ce2ac86483bb0c67c85/docs/examples/watch.vg.json",
     "categories": [
       "Custom Designs"
     ],
@@ -3415,7 +3428,7 @@
     "gallery_name": "vega",
     "example_name": "Weekly Temperature",
     "example_url": "https://vega.github.io/vega/examples/weekly-temperature/",
-    "spec_url": "https://cdn.jsdelivr.net/gh/vega/vega@fdd9ab9d4faf48553c8dfdbcaf7284f485504aaf/docs/examples/weekly-temperature.vg.json",
+    "spec_url": "https://cdn.jsdelivr.net/gh/vega/vega@778beb62be5b2ef404098ce2ac86483bb0c67c85/docs/examples/weekly-temperature.vg.json",
     "categories": [
       "Custom Designs"
     ],
@@ -3428,7 +3441,7 @@
     "gallery_name": "vega",
     "example_name": "Wheat Plot",
     "example_url": "https://vega.github.io/vega/examples/wheat-plot/",
-    "spec_url": "https://cdn.jsdelivr.net/gh/vega/vega@fdd9ab9d4faf48553c8dfdbcaf7284f485504aaf/docs/examples/wheat-plot.vg.json",
+    "spec_url": "https://cdn.jsdelivr.net/gh/vega/vega@778beb62be5b2ef404098ce2ac86483bb0c67c85/docs/examples/wheat-plot.vg.json",
     "categories": [
       "Distributions"
     ],
@@ -3441,7 +3454,7 @@
     "gallery_name": "vega",
     "example_name": "Wheat and Wages",
     "example_url": "https://vega.github.io/vega/examples/wheat-and-wages/",
-    "spec_url": "https://cdn.jsdelivr.net/gh/vega/vega@fdd9ab9d4faf48553c8dfdbcaf7284f485504aaf/docs/examples/wheat-and-wages.vg.json",
+    "spec_url": "https://cdn.jsdelivr.net/gh/vega/vega@778beb62be5b2ef404098ce2ac86483bb0c67c85/docs/examples/wheat-and-wages.vg.json",
     "categories": [
       "Custom Designs"
     ],
@@ -3455,7 +3468,7 @@
     "gallery_name": "vega",
     "example_name": "Wind Vectors",
     "example_url": "https://vega.github.io/vega/examples/wind-vectors/",
-    "spec_url": "https://cdn.jsdelivr.net/gh/vega/vega@fdd9ab9d4faf48553c8dfdbcaf7284f485504aaf/docs/examples/wind-vectors.vg.json",
+    "spec_url": "https://cdn.jsdelivr.net/gh/vega/vega@778beb62be5b2ef404098ce2ac86483bb0c67c85/docs/examples/wind-vectors.vg.json",
     "categories": [
       "Geographic Maps"
     ],
@@ -3468,7 +3481,7 @@
     "gallery_name": "vega",
     "example_name": "Word Cloud",
     "example_url": "https://vega.github.io/vega/examples/word-cloud/",
-    "spec_url": "https://cdn.jsdelivr.net/gh/vega/vega@fdd9ab9d4faf48553c8dfdbcaf7284f485504aaf/docs/examples/word-cloud.vg.json",
+    "spec_url": "https://cdn.jsdelivr.net/gh/vega/vega@778beb62be5b2ef404098ce2ac86483bb0c67c85/docs/examples/word-cloud.vg.json",
     "categories": [
       "Other Chart Types"
     ],
@@ -3479,7 +3492,7 @@
     "gallery_name": "vega",
     "example_name": "World Map",
     "example_url": "https://vega.github.io/vega/examples/world-map/",
-    "spec_url": "https://cdn.jsdelivr.net/gh/vega/vega@fdd9ab9d4faf48553c8dfdbcaf7284f485504aaf/docs/examples/world-map.vg.json",
+    "spec_url": "https://cdn.jsdelivr.net/gh/vega/vega@778beb62be5b2ef404098ce2ac86483bb0c67c85/docs/examples/world-map.vg.json",
     "categories": [
       "Geographic Maps"
     ],
@@ -3492,7 +3505,7 @@
     "gallery_name": "vega",
     "example_name": "Zoomable Binned Plot",
     "example_url": "https://vega.github.io/vega/examples/zoomable-binned-plot/",
-    "spec_url": "https://cdn.jsdelivr.net/gh/vega/vega@fdd9ab9d4faf48553c8dfdbcaf7284f485504aaf/docs/examples/zoomable-binned-plot.vg.json",
+    "spec_url": "https://cdn.jsdelivr.net/gh/vega/vega@778beb62be5b2ef404098ce2ac86483bb0c67c85/docs/examples/zoomable-binned-plot.vg.json",
     "categories": [
       "Interaction Techniques"
     ],
@@ -3505,7 +3518,7 @@
     "gallery_name": "vega",
     "example_name": "Zoomable Circle Packing",
     "example_url": "https://vega.github.io/vega/examples/zoomable-circle-packing/",
-    "spec_url": "https://cdn.jsdelivr.net/gh/vega/vega@fdd9ab9d4faf48553c8dfdbcaf7284f485504aaf/docs/examples/zoomable-circle-packing.vg.json",
+    "spec_url": "https://cdn.jsdelivr.net/gh/vega/vega@778beb62be5b2ef404098ce2ac86483bb0c67c85/docs/examples/zoomable-circle-packing.vg.json",
     "categories": [
       "Interaction Techniques"
     ],
@@ -3518,7 +3531,7 @@
     "gallery_name": "vega",
     "example_name": "Zoomable Scatter Plot",
     "example_url": "https://vega.github.io/vega/examples/zoomable-scatter-plot/",
-    "spec_url": "https://cdn.jsdelivr.net/gh/vega/vega@fdd9ab9d4faf48553c8dfdbcaf7284f485504aaf/docs/examples/zoomable-scatter-plot.vg.json",
+    "spec_url": "https://cdn.jsdelivr.net/gh/vega/vega@778beb62be5b2ef404098ce2ac86483bb0c67c85/docs/examples/zoomable-scatter-plot.vg.json",
     "categories": [
       "Interaction Techniques"
     ],
@@ -3531,7 +3544,7 @@
     "gallery_name": "vega",
     "example_name": "Zoomable World Map",
     "example_url": "https://vega.github.io/vega/examples/zoomable-world-map/",
-    "spec_url": "https://cdn.jsdelivr.net/gh/vega/vega@fdd9ab9d4faf48553c8dfdbcaf7284f485504aaf/docs/examples/zoomable-world-map.vg.json",
+    "spec_url": "https://cdn.jsdelivr.net/gh/vega/vega@778beb62be5b2ef404098ce2ac86483bb0c67c85/docs/examples/zoomable-world-map.vg.json",
     "categories": [
       "Geographic Maps"
     ],

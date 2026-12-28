@@ -20,7 +20,7 @@
     }
   ],
   "version": "3.3.1",
-  "created": "2026-10-25T14:51:58.477148+00:00",
+  "created": "2026-12-28T01:02:43.126580+00:00",
   "resources": [
     {
       "name": "icon_7zip",
@@ -1808,8 +1808,8 @@
       "format": "json",
       "mediatype": "text/json",
       "encoding": "utf-8",
-      "hash": "sha1:fe2b7909b0da821f61e899374235fb90b676cd67",
-      "bytes": 260222,
+      "hash": "sha1:b2a8802fd13a0c103e16a9c97380ef60034d609c",
+      "bytes": 260677,
       "dialect": {
         "json": {
           "keyed": true
