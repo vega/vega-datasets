@@ -1,5 +1,5 @@
 # vega-datasets
-`3.3.1` | [GitHub](git+http://github.com/vega/vega-datasets.git) | 2026-12-28 01:02:43 [UTC]
+`3.3.1` | [GitHub](git+http://github.com/vega/vega-datasets.git) | 2026-12-28 02:45:22 [UTC]
 
 Common repository for example datasets used by Vega related projects. 
 BSD-3-Clause license applies only to package code and infrastructure. Users should verify their use of datasets 
@@ -24,7 +24,7 @@ is a reference starting point only and is provided without any warranty of accur
 7-Zip application icon
 
 ### path
-7zip.png
+data/7zip.png
 ### description
 Application icon from open-source software project. Used in [Image-based Scatter Plot example](https://vega.github.io/vega-lite/examples/scatter_image.html).
 ### sources
@@ -40,7 +40,7 @@ Application icon from open-source software project. Used in [Image-based Scatter
 Airport locations and identifiers
 
 ### path
-airports.csv
+data/airports.csv
 ### description
 Airports in the United States and its territories, including major commercial, regional, 
 and municipal airports. Contains information about each airport's location (latitude/longitude 
@@ -71,7 +71,7 @@ frequency by the FAA's [National Airspace System Resource](https://www.faa.gov/a
 Global annual precipitation grid
 
 ### path
-annual-precip.json
+data/annual-precip.json
 ### description
 A raster grid of global annual precipitation for the year 2016 at a resolution 1 degree of lon/lat per cell.
 ### sources
@@ -87,7 +87,7 @@ A raster grid of global annual precipitation for the year 2016 at a resolution 1
 Anscombe’s quartet: similar statistics, different patterns
 
 ### path
-anscombe.json
+data/anscombe.json
 ### description
 Eleven (x,y) pairs of numbers, with means x̄=9.0 and ȳ=7.5, and identical linear regression 
 lines (same slope and intercept) and correlation coefficients (approximately 0.816). When plotted, reveals starkly 
@@ -118,7 +118,7 @@ statistical analysis should combine both numerical calculations and graphical ex
 Minnesota barley yields by variety and trial site
 
 ### path
-barley.json
+data/barley.json
 ### description
 Yields of barley varieties from experiments conducted by the Minnesota Agricultural
 Experiment Station (MAES) across six sites in Minnesota. The USDA Technical Bulletin No. 735
@@ -152,7 +152,7 @@ Since then it has been used to demonstrate new visualization techniques, includi
 Daily bird migration population centers
 
 ### path
-bird-migration.csv
+data/bird-migration.csv
 ### description
 Daily migration trajectories for ten bird species that breed in North America and cross the
 Atlantic Ocean during autumn migration. Each row gives the geographic center of one species'
@@ -196,7 +196,7 @@ Sandpiper, Solitary Sandpiper, and White-rumped Sandpiper are complete.
 FAA aircraft wildlife strike reports
 
 ### path
-birdstrikes.csv
+data/birdstrikes.csv
 ### description
 Records of reported wildlife strikes received by the U.S. FAA
 ### schema
@@ -230,7 +230,7 @@ Records of reported wildlife strikes received by the U.S. FAA
 U.S. federal receipts and estimates by account
 
 ### path
-budget.json
+data/budget.json
 ### description
 Historical and forecasted federal revenue/receipts produced in 2016 by the U.S. Office of Management and Budget.
 ### schema
@@ -322,7 +322,7 @@ Historical and forecasted federal revenue/receipts produced in 2016 by the U.S. 
 U.S. federal budget balances and forecasts
 
 ### path
-budgets.json
+data/budgets.json
 ### description
 U.S. federal budget projections and actual outcomes from 1980 through 2010. Originally [analyzed](https://archive.nytimes.com/www.nytimes.com/interactive/2010/02/02/us/politics/20100201-budget-porcupine-graphic.html) by The New York Times in 2010. 
 Reveals how budget forecasts made in any given year compared to what actually happened, 
@@ -348,7 +348,7 @@ representing deficits (reaching a particularly large value of -$1.78 trillion du
 Burtin's antibiotic susceptibility measurements
 
 ### path
-burtin.json
+data/burtin.json
 ### description
 Compares the performance of three antibiotics against 16 different bacteria. Based on graphic designer 
 Will Burtin's 1951 visualization of antibiotic effectiveness, originally published in Scope Magazine and
@@ -404,7 +404,7 @@ reads as follows:
 Car specifications and fuel economy
 
 ### path
-cars.json
+data/cars.json
 ### description
 Collection of car specifications and performance metrics from various automobile manufacturers.
 ### schema
@@ -433,7 +433,7 @@ Collection of car specifications and performance metrics from various automobile
 Monthly atmospheric CO2 at Mauna Loa
 
 ### path
-co2-concentration.csv
+data/co2-concentration.csv
 ### description
 Atmospheric CO2 concentration measurements from Mauna Loa Observatory, Hawaii. 
 Contains monthly readings from 1958-2020 with two key measurements:
@@ -466,7 +466,7 @@ Only includes rows with valid data.
 Country life expectancy and fertility over time
 
 ### path
-countries.json
+data/countries.json
 ### description
 Key demographic indicators (life expectancy at birth and fertility rate measured 
 as babies per woman) for various countries from 1955 to 2000 at 5-year intervals. Includes both 
@@ -499,7 +499,7 @@ aims to "show people the big picture" rather than support detailed numeric analy
 British Army deaths by cause in the Crimean War
 
 ### path
-crimea.json
+data/crimea.json
 ### description
 Monthly mortality rates from British military hospitals during the Crimean War (1854-1856), which informed 
 Florence Nightingale's groundbreaking work in public health. Nightingale credits Dr. William Farr for 
@@ -538,7 +538,7 @@ the dramatic impact of sanitary reforms, particularly in reducing preventable de
 Deaths from natural disasters by type and year
 
 ### path
-disasters.csv
+data/disasters.csv
 ### description
 Annual number of deaths from disasters, sourced from EM-DAT (Emergency Events Database) 
 maintained by the Centre for Research on the Epidemiology of Disasters (CRED) at UCLouvain, Belgium. 
@@ -566,7 +566,7 @@ calculating derived indicators, and adapting metadata. Deaths are reported as ab
 U.S. driving distances and gasoline prices
 
 ### path
-driving.json
+data/driving.json
 ### description
 Tracks the relationship between driving habits and gasoline prices 
 in the United States during a period spanning multiple significant events, including 
@@ -591,7 +591,7 @@ the cheap gas era, Arab oil embargo, energy crisis, record low prices, and the
 USGS seismic events from January–February 2018
 
 ### path
-earthquakes.json
+data/earthquakes.json
 ### description
 Represents approximately one week of continuous monitoring from USGS's "all earthquakes" 
 real-time feed, which includes 1,703 seismic events of all magnitudes recorded by the 
@@ -609,7 +609,7 @@ USGS Earthquake Hazards Program from January 31 to February 7, 2018 (UTC).
 Firefox application icon
 
 ### path
-ffox.png
+data/ffox.png
 ### description
 Application icon from open-source software project. Used in [Image-based Scatter Plot example](https://vega.github.io/vega-lite/examples/scatter_image.html).
 ### sources
@@ -625,7 +625,7 @@ Application icon from open-source software project. Used in [Image-based Scatter
 Flare class dependency network
 
 ### path
-flare-dependencies.json
+data/flare-dependencies.json
 ### description
 Network of class dependencies for the Flare visualization library. Each entry
 represents a directed edge where the `source` class depends on (imports) the `target` class.
@@ -641,7 +641,7 @@ IDs correspond to those in `flare.json`.
 Flare package and class hierarchy
 
 ### path
-flare.json
+data/flare.json
 ### description
 Class hierarchy of the Flare visualization library. Used with `flare-dependencies.json`
 to represent the complete package/class structure.
@@ -662,7 +662,7 @@ Represents a tree structure where nodes have different fields depending on their
 U.S. flight delays and routes (10,000 flights)
 
 ### path
-flights-10k.json
+data/flights-10k.json
 ### description
 Flight delay statistics (10,000 rows) from U.S. Bureau of Transportation Statistics. 
 Collected under regulatory reporting requirements (14 CFR Part 234), which mandate 
@@ -690,7 +690,7 @@ that qualifying airlines report on-time performance data to BTS. Transformed usi
 U.S. flight delays (200,000 flights, Arrow)
 
 ### path
-flights-200k.arrow
+data/flights-200k.arrow
 ### description
 Flight delay statistics (200,000 rows) from U.S. Bureau of Transportation Statistics. 
 Collected under regulatory reporting requirements (14 CFR Part 234), which mandate 
@@ -716,7 +716,7 @@ that qualifying airlines report on-time performance data to BTS. Transformed usi
 U.S. flight delays (200,000 flights, JSON)
 
 ### path
-flights-200k.json
+data/flights-200k.json
 ### description
 Flight delay statistics (200,000 rows) from U.S. Bureau of Transportation Statistics. 
 Collected under regulatory reporting requirements (14 CFR Part 234), which mandate 
@@ -742,7 +742,7 @@ that qualifying airlines report on-time performance data to BTS. Transformed usi
 U.S. flight delays and routes (20,000 flights)
 
 ### path
-flights-20k.json
+data/flights-20k.json
 ### description
 Flight delay statistics (20,000 rows) from U.S. Bureau of Transportation Statistics. 
 Collected under regulatory reporting requirements (14 CFR Part 234), which mandate 
@@ -770,7 +770,7 @@ that qualifying airlines report on-time performance data to BTS. Transformed usi
 U.S. flight delays and routes (2,000 flights)
 
 ### path
-flights-2k.json
+data/flights-2k.json
 ### description
 Flight delay statistics (2,000 rows) from U.S. Bureau of Transportation Statistics. 
 Collected under regulatory reporting requirements (14 CFR Part 234), which mandate 
@@ -798,7 +798,7 @@ that qualifying airlines report on-time performance data to BTS. Transformed usi
 U.S. flight delays and routes (3 million flights)
 
 ### path
-flights-3m.parquet
+data/flights-3m.parquet
 ### description
 Flight delay statistics (3 million rows) from U.S. Bureau of Transportation Statistics. 
 Collected under regulatory reporting requirements (14 CFR Part 234), which mandate 
@@ -826,7 +826,7 @@ that qualifying airlines report on-time performance data to BTS. Transformed usi
 U.S. flight delays and routes (5,000 flights)
 
 ### path
-flights-5k.json
+data/flights-5k.json
 ### description
 Flight delay statistics (5,000 rows) from U.S. Bureau of Transportation Statistics. 
 Collected under regulatory reporting requirements (14 CFR Part 234), which mandate 
@@ -854,7 +854,7 @@ that qualifying airlines report on-time performance data to BTS. Transformed usi
 U.S. flight counts by airport route
 
 ### path
-flights-airport.csv
+data/flights-airport.csv
 ### description
 Flight information for the year 2008. Each record consists of an origin airport (identified by IATA id),
 a destination airport, and the count of flights along this route.
@@ -878,7 +878,7 @@ a destination airport, and the count of flights along this route.
 European football match results from five leagues
 
 ### path
-football.json
+data/football.json
 ### description
 Football match outcomes across multiple divisions from 2013 to 2017, part of a
 larger dataset from OpenFootball. The subset was made such that there are records for all five
@@ -906,7 +906,7 @@ chosen divisions over the time period.
 Vega, Vega-Lite and Altair gallery example index
 
 ### path
-gallery-examples.json
+data/gallery-examples.json
 ### description
 An index of examples published in the Vega, Vega-Lite, and Altair
 galleries. Each record describes one example, links to its rendered page and source,
@@ -945,7 +945,7 @@ reflect examples added, removed, or updated in those galleries.
 Gapminder income, life expectancy and population
 
 ### path
-gapminder-health-income.csv
+data/gapminder-health-income.csv
 ### description
 Per-capita income, life expectancy, population and regional grouping. Reference year for the data is not specified. 
 Gapminder historical data is subject to revisions.
@@ -978,7 +978,7 @@ Gapminder (v30, 2023) defines per-capita income as follows:
 Gapminder population, life expectancy and fertility
 
 ### path
-gapminder.json
+data/gapminder.json
 ### description
 Combines key demographic indicators (life expectancy at birth, 
 population, and fertility rate measured as babies per woman) for various countries from 1955 
@@ -1031,7 +1031,7 @@ Notes:
 GIMP application icon
 
 ### path
-gimp.png
+data/gimp.png
 ### description
 Application icon from open-source software project. Used in [Image-based Scatter Plot example](https://vega.github.io/vega-lite/examples/scatter_image.html).
 ### sources
@@ -1047,7 +1047,7 @@ Application icon from open-source software project. Used in [Image-based Scatter
 Simulated hourly GitHub commit counts
 
 ### path
-github.csv
+data/github.csv
 ### description
 Simulated GitHub contribution data showing hourly commit counts across 
 different times of day. Designed to demonstrate typical patterns of developer activity 
@@ -1071,7 +1071,7 @@ in a GitHub-style punchcard visualization format.
 Global land and ocean temperature anomalies
 
 ### path
-global-temp.csv
+data/global-temp.csv
 ### description
 Combined Land-Surface Air and Sea-Surface Water Temperature Anomalies (Land-Ocean Temperature Index, L-OTI), 1880-2023.
 ### schema
@@ -1093,7 +1093,7 @@ Combined Land-Surface Air and Sea-Surface Water Temperature Anomalies (Land-Ocea
 U.S. household income distributions by state and territory
 
 ### path
-income.json
+data/income.json
 ### description
 Household income distribution by US state, derived from the 
 Census Bureau's American Community Survey 3-Year Data (2013). The dataset 
@@ -1124,7 +1124,7 @@ but is not endorsed or certified by the Census Bureau.
 Iowa annual electricity generation by source
 
 ### path
-iowa-electricity.csv
+data/iowa-electricity.csv
 ### description
 Annual net generation of electricity in Iowa by source, in thousand megawatthours. U.S. EIA data downloaded on May 6, 2018. 
 Useful for illustrating stacked area charts. Demonstrates dramatic increase in wind power production.
@@ -1148,7 +1148,7 @@ Useful for illustrating stacked area charts. Demonstrates dramatic increase in w
 U.S. occupation counts by sex and census year
 
 ### path
-jobs.json
+data/jobs.json
 ### description
 U.S. census data on [occupations](https://usa.ipums.org/usa-action/variables/OCC1950#codes_section) by sex and year across decades between 1850 and 2000. Obtained from IPUMS USA, which "collects, preserves and harmonizes U.S. census microdata" from as early as 1790.
 
@@ -1192,7 +1192,7 @@ Steven Ruggles, Katie Genadek, Ronald Goeken, Josiah Grover, and Matthew Sobek. 
 Los Angeles Times death records for the 1992 unrest
 
 ### path
-la-riots.csv
+data/la-riots.csv
 ### description
 A comprehensive record of fatalities during the five days of civil unrest in Los Angeles beginning 
 April 29, 1992, documenting over 60 deaths with associated geographic coordinates where each person lost their life.
@@ -1221,7 +1221,7 @@ Originally compiled and published by the Los Angeles Times Data Desk.
 London borough boundaries including the City of London
 
 ### path
-londonBoroughs.json
+data/londonBoroughs.json
 ### description
 Boundaries of London boroughs reprojected and simplified from `London_Borough_Excluding_MHW` shapefile. 
 Original data "contains National Statistics data © Crown copyright and database right (2015)" 
@@ -1239,7 +1239,7 @@ and "Contains Ordnance Survey data © Crown copyright and database right [2015].
 London borough centroids including the City of London
 
 ### path
-londonCentroids.json
+data/londonCentroids.json
 ### description
 Calculated from `londonBoroughs.json` using [`d3.geoCentroid`](https://d3js.org/d3-geo/math#geoCentroid).
 ### schema
@@ -1262,7 +1262,7 @@ Calculated from `londonBoroughs.json` using [`d3.geoCentroid`](https://d3js.org/
 London Underground and DLR line segments
 
 ### path
-londonTubeLines.json
+data/londonTubeLines.json
 ### description
 A [topologically-encoded](https://github.com/topojson/topojson) representation of select London Underground rail lines, derived from OpenStreetMap
 data. These 394 LineString geometries, encoded using 406 arcs, depict transport paths between stations with stations marked as nodes
@@ -1282,7 +1282,7 @@ reflects the system as of February 4, 2018, and may not incorporate subsequent m
 Synthetic group memberships for lookup examples
 
 ### path
-lookup_groups.csv
+data/lookup_groups.csv
 ### description
 A nine-row lookup table for the `lookup_people.csv` dataset, 
 mapping people to groups. Used to [demonstrate](https://vega.github.io/vega-lite/examples/lookup.html) `lookup` transforms.
@@ -1305,7 +1305,7 @@ mapping people to groups. Used to [demonstrate](https://vega.github.io/vega-lite
 Synthetic people with ages and heights
 
 ### path
-lookup_people.csv
+data/lookup_people.csv
 ### description
 A synthetic list of nine people and their associated name, age, 
 and height in centimeters. Used in conjunction with `lookup_groups.csv` 
@@ -1330,7 +1330,7 @@ to [demonstrate](https://vega.github.io/vega-lite/examples/lookup.html) `lookup`
 Les Misérables character coappearance network
 
 ### path
-miserables.json
+data/miserables.json
 ### description
 A weighted network of coappearances of characters in Victor Hugo's novel "Les Miserables". 
 Nodes represent characters as indicated by the labels and edges connect any pair of characters 
@@ -1350,7 +1350,7 @@ coappearances.
 English and British rulers for Wheat and Wages
 
 ### path
-monarchs.json
+data/monarchs.json
 ### description
 A chronological list of English and British monarchs from Elizabeth I through George IV.
 
@@ -1392,7 +1392,7 @@ Source data has been verified against the kings & queens and interregnum pages o
 Movie box office, budgets and ratings
 
 ### path
-movies.json
+data/movies.json
 ### description
 A collection of films and their performance metrics, including box office earnings, budgets,
 and audience ratings. Contains known data quality issues typical of real-world datasets:
@@ -1426,7 +1426,7 @@ and validation skills in real-world analysis workflows.
 Simulated points from a bivariate normal distribution
 
 ### path
-normal-2d.json
+data/normal-2d.json
 ### description
 Five hundred paired coordinates sampled from a bivariate normal distribution. The data is centered near the 
 origin with standard deviations indicating a relatively equal spread in both dimensions. 
@@ -1457,7 +1457,7 @@ A contrast to uniformly distributed data in `uniform-2d.json`
 U.S. state obesity rates
 
 ### path
-obesity.json
+data/obesity.json
 ### description
 State-level obesity rates (BMI >= 30) for the U.S. in 1995. 
 Originally [Behavioral Risk Factor Surveillance System (BRFSS)](https://www.cdc.gov/brfss/index.html) statistics.
@@ -1481,7 +1481,7 @@ Originally [Behavioral Risk Factor Surveillance System (BRFSS)](https://www.cdc.
 VIX daily open, high, low and close values
 
 ### path
-ohlc.json
+data/ohlc.json
 ### description
 Performance of the Chicago Board Options Exchange 
 [Volatility Index](https://en.wikipedia.org/wiki/VIX) (VIX) in the summer of 2009.
@@ -1509,7 +1509,7 @@ The precise methodology used to derive the signal and calculate the ret columns 
 Palmer Archipelago penguin measurements
 
 ### path
-penguins.json
+data/penguins.json
 ### description
 Records of morphological measurements and demographic information from 344 Palmer Archipelago 
 penguins across three species. Collected by [Dr. Kristen Gorman](https://www.uaf.edu/cfos/people/faculty/detail/kristen-gorman.php) and the Palmer Station Antarctica [LTER](https://lternet.edu/). 
@@ -1542,7 +1542,7 @@ variations between species and sexual dimorphism in Antarctic penguins.
 Platformer terrain pixels from Celeste assets
 
 ### path
-platformer-terrain.json
+data/platformer-terrain.json
 ### description
 Assets from the video game Celeste. Added in [#376](https://github.com/vega/vega-datasets/pull/376)
 ### schema
@@ -1566,7 +1566,7 @@ Assets from the video game Celeste. Added in [#376](https://github.com/vega/vega
 U.S. candidate campaign finance summaries
 
 ### path
-political-contributions.json
+data/political-contributions.json
 ### description
 Summary financial information on contributions to candidates for U.S. 
 elections. An updated version is available from the "all candidates" files (in pipe-delimited format)
@@ -1629,7 +1629,7 @@ Additionally, the FEC's Github [repository](https://github.com/fecgov/FEC) state
 U.S. population by age, sex and census year
 
 ### path
-population.json
+data/population.json
 ### description
 U.S. population counts by age group (0-90+ in 5-year intervals) and sex 
 for each decade between 1850 and 2000, collected and harmonized from historical census records by IPUMS USA.
@@ -1663,7 +1663,7 @@ http://doi.org/10.18128/D010.V6.0
 U.S. population, engineering employment and hurricane landfalls
 
 ### path
-population_engineers_hurricanes.csv
+data/population_engineers_hurricanes.csv
 ### description
 Per-state population (2016 ACS 1-Year), ratio of engineers to total civilian employed population (2016 ACS 1-Year), and total hurricane landfalls (possibly 1851-2015). Used in Vega-Lite example,
 [Three Choropleths Representing Disjoint Data from the Same Table](https://vega.github.io/vega-lite/examples/geo_repeat.html)
@@ -1691,7 +1691,7 @@ Per-state population (2016 ACS 1-Year), ratio of engineers to total civilian emp
 Seattle hourly climate normals for 1981–2010
 
 ### path
-seattle-weather-hourly-normals.csv
+data/seattle-weather-hourly-normals.csv
 ### description
 Hourly weather normals with metric units. The 1981-2010 Climate Normals are 
 NCDC's three-decade averages of climatological variables, including temperature and 
@@ -1719,7 +1719,7 @@ and updated the format to be easier to parse.
 Seattle daily weather from 2012–2015
 
 ### path
-seattle-weather.csv
+data/seattle-weather.csv
 ### description
 Daily weather in metric units. Transformed using `/scripts/weather.py`. 
 The categorical "weather" field is synthesized from multiple fields in the original dataset. 
@@ -1747,7 +1747,7 @@ This data is intended for instructional purposes.
 S&P 500 daily index values and volume
 
 ### path
-sp500-2000.csv
+data/sp500-2000.csv
 ### description
 S&amp;P 500 index values from 2000 to 2020.
 ### schema
@@ -1770,7 +1770,7 @@ S&amp;P 500 index values from 2000 to 2020.
 S&P 500 monthly closing values
 
 ### path
-sp500.csv
+data/sp500.csv
 ### description
 Monthly closing values of the S&P 500 stock market index 
 from January 2000 to March 2010. Captures several significant market events including 
@@ -1787,7 +1787,7 @@ the dot-com bubble burst (2000-2002), the mid-2000s bull market, and the 2008 fi
 Year-round habitat coverage for four species by U.S. county
 
 ### path
-species.csv
+data/species.csv
 ### description
 Percentage of year-round habitat for four species -- American robin, white-tailed deer, 
 American bullfrog, and common gartersnake -- within US counties, derived from USGS 
@@ -1827,7 +1827,7 @@ for zonal statistics.
 Monthly stock prices for five companies
 
 ### path
-stocks.csv
+data/stocks.csv
 ### description
 Monthly stock prices for five companies from 2000 to 2010.
 ### schema
@@ -1842,7 +1842,7 @@ Monthly stock prices for five companies from 2000 to 2010.
 Restaurant and cafe latitudes in Seattle's University District
 
 ### path
-udistrict.json
+data/udistrict.json
 ### description
 Point locations of restaurants and cafes in Seattle's University 
 District, categorized by cuisine type. Used to create a [ridgeline plot example](https://vega.github.io/vega/examples/u-district-cuisine/) 
@@ -1859,7 +1859,7 @@ using this dataset states that it originally appeared in Alaska Airlines Beyond 
 U.S. unemployment by industry over time
 
 ### path
-unemployment-across-industries.json
+data/unemployment-across-industries.json
 ### description
 Industry-level unemployment from the Current Population Survey 
 (CPS), published monthly by the U.S. Bureau of Labor Statistics. Includes unemployed persons 
@@ -1900,7 +1900,7 @@ See full BLS [terms of service](https://www.bls.gov/developers/termsOfService.ht
 U.S. county unemployment rates
 
 ### path
-unemployment.tsv
+data/unemployment.tsv
 ### description
 County-level unemployment rates in the United States, with data generally
 consistent with levels reported in 2009. The dataset is structured as tab-separated values.
@@ -1948,7 +1948,7 @@ When using BLS public data API and datasets, users should adhere to the [BLS Ter
 Simulated points from a bivariate uniform distribution
 
 ### path
-uniform-2d.json
+data/uniform-2d.json
 ### description
 Five hundred paired coordinates (u, v) sampled from a bivariate uniform distribution. Centered near the
 origin with ranges spanning approximately [-0.5, 0.5] in both dimensions. The variables exhibit negligible
@@ -1974,7 +1974,7 @@ A contrast to normally distributed data in `normal-2d.json`.
 U.S. land, state and county boundaries at 1:10 million scale
 
 ### path
-us-10m.json
+data/us-10m.json
 ### description
 US county boundaries represented at a 1:10,000,000 scale in 
 [TopoJSON](https://github.com/topojson/topojson) format, which optimizes for 
@@ -1995,7 +1995,7 @@ in turn is a redistribution of the Census Bureau's cartographic boundary shapefi
 U.S. monthly employment totals by sector
 
 ### path
-us-employment.csv
+data/us-employment.csv
 ### description
 Monthly employment total in a variety of job categories from January 2006 through December 2015, 
 seasonally adjusted and reported in thousands. Downloaded and reformatted on Nov. 11, 2018.
@@ -2054,7 +2054,7 @@ negative and positive values.
 U.S. state capitals and capitol building locations
 
 ### path
-us-state-capitals.json
+data/us-state-capitals.json
 ### description
 Geographical coordinates and names of U.S. state capitals, transformed using `scripts/us-state-capitals.py`. 
 Includes latitude, longitude, state name, and capital city name for all 50 U.S. states. 
@@ -2090,7 +2090,7 @@ According to [USGS](https://www.usgs.gov/faqs/what-are-terms-uselicensing-map-se
 Mount Eden volcano elevation grid
 
 ### path
-volcano.json
+data/volcano.json
 ### description
 Elevation measurements of Maunga Whau (Mt Eden), a volcano in Auckland, New Zealand, representing 
 a rectangular area of 870 meters by 610 meters. Spacing between measurement points is approximately 
@@ -2105,7 +2105,7 @@ Should not be regarded as accurate.
 Seattle and New York daily weather from 2012–2015
 
 ### path
-weather.csv
+data/weather.csv
 ### description
 Daily weather observations from Seattle and New York.
 Transformed from NOAA data using the script `/scripts/weather.py`.
@@ -2135,7 +2135,7 @@ Intended for instructional purposes.
 Example temperatures with normals, records and forecasts
 
 ### path
-weekly-weather.json
+data/weekly-weather.json
 ### description
 Instructional dataset showing actual and predicted temperature data.
 
@@ -2147,7 +2147,7 @@ Instructional dataset showing actual and predicted temperature data.
 Playfair's wheat prices and wages from 1565–1820
 
 ### path
-wheat.json
+data/wheat.json
 ### description
 As noted by in this protovis [example](https://mbostock.github.io/protovis/ex/wheat.html),
 "In an 1822 letter to Parliament, [William Playfair](https://en.wikipedia.org/wiki/William_Playfair), a Scottish engineer 
@@ -2176,7 +2176,7 @@ He intended to demonstrate that:
 Simulated wind vectors over northwestern Europe
 
 ### path
-windvectors.csv
+data/windvectors.csv
 ### description
 Simulated wind patterns over northwestern Europe.
 ### schema
@@ -2193,7 +2193,7 @@ Simulated wind patterns over northwestern Europe.
 World land and country boundaries at 1:110 million scale
 
 ### path
-world-110m.json
+data/world-110m.json
 ### description
 A 1:110,000,000-scale world map in [TopoJSON](https://github.com/topojson/topojson) format, optimized for 
 web-based visualization. The simplified geographic boundaries focus on two key elements: 
@@ -2219,7 +2219,7 @@ resource for creating web-based world maps where precise boundary detail isn't r
 ZIP code locations and place names
 
 ### path
-zipcodes.csv
+data/zipcodes.csv
 ### description
 Postal codes mapped to their geographical coordinates (latitude/longitude in WGS84) 
 and administrative hierarchies, for the United States and Puerto Rico. The GeoNames 

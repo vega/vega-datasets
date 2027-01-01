@@ -115,8 +115,9 @@ def test_resource_title_length(filename: str, resource: dict) -> None:
 
 def test_resource_titles_match_source() -> None:
     """Catch title edits made without rebuilding the descriptor."""
+    # The TOML names files within data/; the descriptor's paths start from the root.
     expected = {
-        resource["path"]: resource["title"]
+        f"data/{resource['path']}": resource["title"]
         for resource in _SOURCE_RESOURCES
         if "title" in resource
     }
@@ -136,7 +137,7 @@ def test_file_exists(resource: dict) -> None:
     assert "path" in resource, (
         f"descriptor regression: resource {resource.get('name')!r} has no 'path'"
     )
-    path = DATA / resource["path"]
+    path = REPO / resource["path"]
     assert path.exists(), f"missing data file: {resource['path']}"
 
 
@@ -146,7 +147,7 @@ def test_bytes_match(resource: dict) -> None:
     assert "bytes" in resource, (
         f"descriptor regression: 'bytes' missing for {resource['name']!r}"
     )
-    path = DATA / resource["path"]
+    path = REPO / resource["path"]
     if not path.exists():
         pytest.skip(f"file missing — see test_file_exists[{resource['name']}]")
     declared = resource["bytes"]
@@ -168,7 +169,7 @@ def test_sha1_matches_git_blob(resource: dict) -> None:
         f"descriptor regression: hash format not sha1 for {resource['name']!r}: "
         f"{declared!r}"
     )
-    path = DATA / resource["path"]
+    path = REPO / resource["path"]
     if not path.exists():
         pytest.skip(f"file missing — see test_file_exists[{resource['name']}]")
     expected = declared.removeprefix("sha1:")
@@ -186,7 +187,9 @@ def test_every_data_file_is_described() -> None:
     """
     described = {resource["path"] for resource in _RESOURCES}
     on_disk = {
-        fp.name for fp in iter_data_dir(DATA) if ResourceAdapter.is_supported(fp)
+        fp.relative_to(REPO).as_posix()
+        for fp in iter_data_dir(DATA)
+        if ResourceAdapter.is_supported(fp)
     }
     missing = sorted(on_disk - described)
     assert not missing, f"not in datapackage.json (run `npm run build`): {missing}"
@@ -272,8 +275,7 @@ def test_schema_and_rows(resource: dict, schema_limit_rows: int | None) -> None:
     # hash-count errors that phase 1 already covers more completely. Don't
     # flip without verifying upstream.
     checklist = Checklist(skip_errors=["byte-count", "hash-count"])
-    # basepath workaround: descriptor paths are bare filenames under data/ (see #758).
-    package = Package({"resources": [deepcopy(resource)]}, basepath=str(DATA))
+    package = Package({"resources": [deepcopy(resource)]}, basepath=str(REPO))
     report = package.validate(
         checklist=checklist, limit_rows=schema_limit_rows, parallel=False
     )
