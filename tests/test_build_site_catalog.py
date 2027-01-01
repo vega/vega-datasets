@@ -75,7 +75,7 @@ def test_thumbnail_urls_follow_the_registry_commit() -> None:
     assert thumbnail_urls("vega", "bar-chart", raw_vg) == thumbnail_urls(
         "vega", "bar-chart", vg
     )
-    py = "https://cdn.jsdelivr.net/gh/vega/altair@0a1b2c/tests/examples_arguments_syntax/x.py"
+    py = "https://cdn.jsdelivr.net/gh/vega/altair@0a1b2c/examples/arguments_syntax/x.py"
     assert thumbnail_urls("altair", "x", py) == [
         "https://altair-viz.github.io/_static/x-thumb.png",
         "https://altair-viz.github.io/_static/x-thumb.svg",

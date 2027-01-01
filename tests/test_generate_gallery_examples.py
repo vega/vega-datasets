@@ -69,7 +69,7 @@ def _altair_record(**overrides):
         "name": "scatter_plot",
         "title": "Scatter Plot",
         "url": "https://altair-viz.github.io/gallery/scatter_plot.html",
-        "path": "tests/examples_arguments_syntax/scatter_plot.py",
+        "path": "examples/arguments_syntax/scatter_plot.py",
         "description": "A scatter plot example.",
         "categories": ["scatter plots"],
         "datasets": ["cars"],
@@ -616,7 +616,7 @@ def test_build_example_list_maps_altair_published_index():
     scatter = altair_entries[0]
     assert scatter["spec_url"] == (
         "https://cdn.jsdelivr.net/gh/vega/altair@fedcba9876543210/"
-        "tests/examples_arguments_syntax/scatter_plot.py"
+        "examples/arguments_syntax/scatter_plot.py"
     )
     assert scatter["example_name"] == "Scatter Plot"
     assert scatter["example_url"].endswith("/gallery/scatter_plot.html")
@@ -625,10 +625,16 @@ def test_build_example_list_maps_altair_published_index():
     assert scatter["description"] is None
 
 
-def test_build_example_list_rejects_altair_method_source_as_canonical():
-    index = _altair_index(
-        _altair_record(path="tests/examples_methods_syntax/scatter_plot.py")
-    )
+@pytest.mark.parametrize(
+    "path",
+    [
+        "examples/methods_syntax/scatter_plot.py",
+        # Location before Altair v6.4.0.
+        "tests/examples_arguments_syntax/scatter_plot.py",
+    ],
+)
+def test_build_example_list_rejects_non_canonical_altair_source(path):
+    index = _altair_index(_altair_record(path=path))
     with pytest.raises(ValueError, match="non-canonical source path"):
         build_example_list({}, {}, index, FAKE_REFS, VALID_NAMES)
 
